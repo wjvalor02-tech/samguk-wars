@@ -722,6 +722,10 @@
       "file": "game/ground.webp",
       "small": "game/small/ground.webp"
     },
+    "ground_court": {
+      "file": "game/ground_court.webp",
+      "small": "game/small/ground_court.webp"
+    },
     "ground_forest": {
       "file": "game/ground_forest.webp",
       "small": "game/small/ground_forest.webp"
@@ -729,6 +733,10 @@
     "ground_grass": {
       "file": "game/ground_grass.webp",
       "small": "game/small/ground_grass.webp"
+    },
+    "ground_moss": {
+      "file": "game/ground_moss.webp",
+      "small": "game/small/ground_moss.webp"
     },
     "ground_road": {
       "file": "game/ground_road.webp",
