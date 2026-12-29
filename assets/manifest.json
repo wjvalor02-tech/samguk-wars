@@ -495,6 +495,13 @@
       "file": "game/fx_sosurim_w.webp",
       "small": "game/small/fx_sosurim_w.webp"
     },
+    "fx_splash8": {
+      "file": "game/fx_splash8.webp",
+      "frames": 8,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "small": "game/small/fx_splash8.webp"
+    },
     "fx_wideok_e": {
       "file": "game/fx_wideok_e.webp",
       "small": "game/small/fx_wideok_e.webp"
@@ -714,6 +721,22 @@
     "ground": {
       "file": "game/ground.webp",
       "small": "game/small/ground.webp"
+    },
+    "ground_forest": {
+      "file": "game/ground_forest.webp",
+      "small": "game/small/ground_forest.webp"
+    },
+    "ground_grass": {
+      "file": "game/ground_grass.webp",
+      "small": "game/small/ground_grass.webp"
+    },
+    "ground_road": {
+      "file": "game/ground_road.webp",
+      "small": "game/small/ground_road.webp"
+    },
+    "ground_yard": {
+      "file": "game/ground_yard.webp",
+      "small": "game/small/ground_yard.webp"
     },
     "hero_beopheung_attack8": {
       "file": "game/hero_beopheung_attack8.webp",
