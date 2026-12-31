@@ -5,25 +5,29 @@
       "originX": 0.499,
       "originY": 0.644,
       "ground": 0.623,
-      "height": 281
+      "height": 281,
+      "small": "game/small/bamboo.webp"
     },
     "bankskin_face": {
       "file": "game/bankskin_face.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 58
+      "height": 58,
+      "small": "game/small/bankskin_face.webp"
     },
     "bankskin_top": {
       "file": "game/bankskin_top.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 56
+      "height": 56,
+      "small": "game/small/bankskin_top.webp"
     },
     "beacon": {
       "file": "game/beacon.webp",
       "originX": 0.415,
       "originY": 0.36,
-      "height": 230
+      "height": 230,
+      "small": "game/small/beacon.webp"
     },
     "bg_codex": {
       "file": "game/bg_codex.webp"
@@ -36,14 +40,16 @@
       "originX": 0.5,
       "originY": 0.769,
       "ground": 0.741,
-      "height": 164
+      "height": 164,
+      "small": "game/small/boulders.webp"
     },
     "bush": {
       "file": "game/bush.webp",
       "originX": 0.498,
       "originY": 0.814,
       "ground": 0.729,
-      "height": 141
+      "height": 141,
+      "small": "game/small/bush.webp"
     },
     "card_gwansan": {
       "file": "game/card_gwansan.webp"
@@ -56,7 +62,8 @@
       "originX": 0.5,
       "originY": 0.732,
       "ground": 0.732,
-      "height": 315
+      "height": 315,
+      "small": "game/small/cave.webp"
     },
     "cliff": {
       "file": "game/cliff.webp"
@@ -66,7 +73,8 @@
       "originX": 0.507,
       "originY": 0.821,
       "ground": 0.821,
-      "height": 403
+      "height": 403,
+      "small": "game/small/crag.webp"
     },
     "fx_beopheung_e": {
       "file": "game/fx_beopheung_e.webp",
@@ -608,13 +616,15 @@
         0.464,
         0.481
       ],
-      "corner": 0.778
+      "corner": 0.778,
+      "small": "game/small/gate_blue.webp"
     },
     "gate_blue_leaf": {
       "file": "game/gate_blue_leaf.webp",
       "originX": 0,
       "originY": 1,
-      "height": 130
+      "height": 130,
+      "small": "game/small/gate_blue_leaf.webp"
     },
     "gate_blue_ruin": {
       "file": "game/gate_blue_ruin.webp",
@@ -626,7 +636,8 @@
         0.493,
         0.457
       ],
-      "corner": 0.79
+      "corner": 0.79,
+      "small": "game/small/gate_blue_ruin.webp"
     },
     "gate_goguryeo": {
       "file": "game/gate_goguryeo.webp",
@@ -638,13 +649,15 @@
         0.464,
         0.481
       ],
-      "corner": 0.778
+      "corner": 0.778,
+      "small": "game/small/gate_goguryeo.webp"
     },
     "gate_goguryeo_leaf": {
       "file": "game/gate_goguryeo_leaf.webp",
       "originX": 0,
       "originY": 1,
-      "height": 130
+      "height": 130,
+      "small": "game/small/gate_goguryeo_leaf.webp"
     },
     "gate_goguryeo_ruin": {
       "file": "game/gate_goguryeo_ruin.webp",
@@ -656,7 +669,8 @@
         0.493,
         0.457
       ],
-      "corner": 0.79
+      "corner": 0.79,
+      "small": "game/small/gate_goguryeo_ruin.webp"
     },
     "gate_red": {
       "file": "game/gate_red.webp",
@@ -668,13 +682,15 @@
         0.464,
         0.468
       ],
-      "corner": 0.775
+      "corner": 0.775,
+      "small": "game/small/gate_red.webp"
     },
     "gate_red_leaf": {
       "file": "game/gate_red_leaf.webp",
       "originX": 0,
       "originY": 1,
-      "height": 130
+      "height": 130,
+      "small": "game/small/gate_red_leaf.webp"
     },
     "gate_red_ruin": {
       "file": "game/gate_red_ruin.webp",
@@ -686,7 +702,8 @@
         0.497,
         0.441
       ],
-      "corner": 0.789
+      "corner": 0.789,
+      "small": "game/small/gate_red_ruin.webp"
     },
     "gate_silla": {
       "file": "game/gate_silla.webp",
@@ -698,13 +715,15 @@
         0.464,
         0.468
       ],
-      "corner": 0.775
+      "corner": 0.775,
+      "small": "game/small/gate_silla.webp"
     },
     "gate_silla_leaf": {
       "file": "game/gate_silla_leaf.webp",
       "originX": 0,
       "originY": 1,
-      "height": 130
+      "height": 130,
+      "small": "game/small/gate_silla_leaf.webp"
     },
     "gate_silla_ruin": {
       "file": "game/gate_silla_ruin.webp",
@@ -716,7 +735,8 @@
         0.497,
         0.441
       ],
-      "corner": 0.789
+      "corner": 0.789,
+      "small": "game/small/gate_silla_ruin.webp"
     },
     "ground": {
       "file": "game/ground.webp",
@@ -749,36 +769,55 @@
     "hero_beopheung_attack8": {
       "file": "game/hero_beopheung_attack8.webp",
       "frames": 8,
-      "frameWidth": 220,
-      "frameHeight": 288,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.902,
+      "frameWidth": 338,
+      "frameHeight": 399,
+      "originX": 0.365,
+      "originY": 0.942,
+      "bodyRatio": 0.674,
       "height": 150,
-      "small": "game/small/hero_beopheung_attack8.webp"
+      "small": "game/small/hero_beopheung_attack8.webp",
+      "model": true
     },
     "hero_beopheung_back8": {
       "file": "game/hero_beopheung_back8.webp",
       "frames": 8,
-      "frameWidth": 158,
-      "frameHeight": 195,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 1.079,
+      "frameWidth": 204,
+      "frameHeight": 340,
+      "originX": 0.434,
+      "originY": 0.946,
+      "bodyRatio": 0.791,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_beopheung_back8.webp"
+      "small": "game/small/hero_beopheung_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_beopheung_backside8": {
+      "file": "game/hero_beopheung_backside8.webp",
+      "frames": 8,
+      "frameWidth": 262,
+      "frameHeight": 312,
+      "originX": 0.437,
+      "originY": 0.941,
+      "bodyRatio": 0.862,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_beopheung_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_beopheung_death8": {
       "file": "game/hero_beopheung_death8.webp",
       "frames": 8,
-      "frameWidth": 314,
-      "frameHeight": 292,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.892,
+      "frameWidth": 219,
+      "frameHeight": 309,
+      "originX": 0.509,
+      "originY": 0.921,
+      "bodyRatio": 0.87,
       "height": 150,
-      "small": "game/small/hero_beopheung_death8.webp"
+      "small": "game/small/hero_beopheung_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_beopheung_face": {
       "file": "game/hero_beopheung_face.webp"
@@ -786,25 +825,43 @@
     "hero_beopheung_front8": {
       "file": "game/hero_beopheung_front8.webp",
       "frames": 8,
-      "frameWidth": 147,
-      "frameHeight": 193,
-      "originX": 0.5,
-      "originY": 0.983,
-      "bodyRatio": 1.087,
+      "frameWidth": 164,
+      "frameHeight": 278,
+      "originX": 0.509,
+      "originY": 0.949,
+      "bodyRatio": 0.967,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_beopheung_front8.webp"
+      "small": "game/small/hero_beopheung_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_beopheung_frontside8": {
+      "file": "game/hero_beopheung_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 210,
+      "frameHeight": 279,
+      "originX": 0.531,
+      "originY": 0.938,
+      "bodyRatio": 0.964,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_beopheung_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_beopheung_hurt8": {
       "file": "game/hero_beopheung_hurt8.webp",
       "frames": 8,
-      "frameWidth": 241,
-      "frameHeight": 310,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.84,
+      "frameWidth": 211,
+      "frameHeight": 308,
+      "originX": 0.533,
+      "originY": 0.924,
+      "bodyRatio": 0.873,
       "height": 150,
-      "small": "game/small/hero_beopheung_hurt8.webp"
+      "small": "game/small/hero_beopheung_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_beopheung_motion": {
       "file": "game/hero_beopheung_motion.webp",
@@ -823,36 +880,54 @@
     "hero_beopheung_run8": {
       "file": "game/hero_beopheung_run8.webp",
       "frames": 8,
-      "frameWidth": 206,
-      "frameHeight": 243,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 1.072,
+      "frameWidth": 220,
+      "frameHeight": 288,
+      "originX": 0.507,
+      "originY": 0.933,
+      "bodyRatio": 0.933,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_beopheung_run8.webp"
+      "small": "game/small/hero_beopheung_run8.webp",
+      "model": true
     },
     "hero_beopheung_sheet": {
       "file": "game/hero_beopheung_sheet.webp",
       "frames": 5,
-      "frameWidth": 191,
-      "frameHeight": 279,
-      "originX": 0.5,
-      "originY": 0.995,
-      "bodyRatio": 0.932,
+      "frameWidth": 316,
+      "frameHeight": 378,
+      "originX": 0.366,
+      "originY": 0.941,
+      "bodyRatio": 0.711,
       "height": 150,
-      "small": "game/small/hero_beopheung_sheet.webp"
+      "small": "game/small/hero_beopheung_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_beopheung_skills16": {
       "file": "game/hero_beopheung_skills16.webp",
       "frames": 16,
-      "frameWidth": 281,
-      "frameHeight": 235,
-      "originX": 0.38,
-      "originY": 1,
-      "bodyRatio": 0.893,
+      "frameWidth": 329,
+      "frameHeight": 420,
+      "originX": 0.378,
+      "originY": 0.945,
+      "bodyRatio": 0.64,
       "height": 150,
-      "small": "game/small/hero_beopheung_skills16.webp"
+      "small": "game/small/hero_beopheung_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_beopheung_stand5": {
+      "file": "game/hero_beopheung_stand5.webp",
+      "frames": 5,
+      "frameWidth": 215,
+      "frameHeight": 311,
+      "originX": 0.463,
+      "originY": 0.925,
+      "bodyRatio": 0.864,
+      "height": 150,
+      "small": "game/small/hero_beopheung_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_beopheung_walk": {
       "file": "game/hero_beopheung_walk.webp",
@@ -888,45 +963,55 @@
     "hero_geunchogo_attack8": {
       "file": "game/hero_geunchogo_attack8.webp",
       "frames": 8,
-      "frameWidth": 404,
-      "frameHeight": 270,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.962,
+      "frameWidth": 409,
+      "frameHeight": 350,
+      "originX": 0.428,
+      "originY": 0.919,
+      "bodyRatio": 0.768,
       "height": 150,
-      "small": "game/small/hero_geunchogo_attack8.webp"
+      "small": "game/small/hero_geunchogo_attack8.webp",
+      "model": true
     },
     "hero_geunchogo_back8": {
       "file": "game/hero_geunchogo_back8.webp",
       "frames": 8,
-      "frameWidth": 157,
-      "frameHeight": 214,
-      "originX": 0.5,
-      "originY": 0.988,
-      "bodyRatio": 0.982,
+      "frameWidth": 205,
+      "frameHeight": 299,
+      "originX": 0.61,
+      "originY": 0.946,
+      "bodyRatio": 0.899,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_geunchogo_back8.webp"
+      "small": "game/small/hero_geunchogo_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_geunchogo_backside8": {
+      "file": "game/hero_geunchogo_backside8.webp",
+      "frames": 8,
+      "frameWidth": 304,
+      "frameHeight": 297,
+      "originX": 0.599,
+      "originY": 0.956,
+      "bodyRatio": 0.905,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_geunchogo_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_geunchogo_death8": {
       "file": "game/hero_geunchogo_death8.webp",
       "frames": 8,
-      "frameWidth": 358,
-      "frameHeight": 284,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.917,
+      "frameWidth": 282,
+      "frameHeight": 304,
+      "originX": 0.617,
+      "originY": 0.901,
+      "bodyRatio": 0.884,
       "height": 150,
-      "play": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        6,
-        7
-      ],
-      "small": "game/small/hero_geunchogo_death8.webp"
+      "small": "game/small/hero_geunchogo_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_geunchogo_face": {
       "file": "game/hero_geunchogo_face.webp"
@@ -934,25 +1019,43 @@
     "hero_geunchogo_front8": {
       "file": "game/hero_geunchogo_front8.webp",
       "frames": 8,
-      "frameWidth": 203,
-      "frameHeight": 220,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.953,
+      "frameWidth": 188,
+      "frameHeight": 293,
+      "originX": 0.606,
+      "originY": 0.931,
+      "bodyRatio": 0.917,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_geunchogo_front8.webp"
+      "small": "game/small/hero_geunchogo_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_geunchogo_frontside8": {
+      "file": "game/hero_geunchogo_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 272,
+      "frameHeight": 297,
+      "originX": 0.603,
+      "originY": 0.932,
+      "bodyRatio": 0.905,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_geunchogo_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_geunchogo_hurt8": {
       "file": "game/hero_geunchogo_hurt8.webp",
       "frames": 8,
-      "frameWidth": 260,
-      "frameHeight": 261,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.994,
+      "frameWidth": 281,
+      "frameHeight": 333,
+      "originX": 0.651,
+      "originY": 0.837,
+      "bodyRatio": 0.807,
       "height": 150,
-      "small": "game/small/hero_geunchogo_hurt8.webp"
+      "small": "game/small/hero_geunchogo_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_geunchogo_motion": {
       "file": "game/hero_geunchogo_motion.webp",
@@ -971,36 +1074,54 @@
     "hero_geunchogo_run8": {
       "file": "game/hero_geunchogo_run8.webp",
       "frames": 8,
-      "frameWidth": 284,
-      "frameHeight": 248,
-      "originX": 0.5,
-      "originY": 0.991,
-      "bodyRatio": 1.048,
+      "frameWidth": 315,
+      "frameHeight": 299,
+      "originX": 0.606,
+      "originY": 0.939,
+      "bodyRatio": 0.899,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_geunchogo_run8.webp"
+      "small": "game/small/hero_geunchogo_run8.webp",
+      "model": true
     },
     "hero_geunchogo_sheet": {
       "file": "game/hero_geunchogo_sheet.webp",
       "frames": 5,
-      "frameWidth": 272,
-      "frameHeight": 264,
-      "originX": 0.5,
-      "originY": 0.989,
-      "bodyRatio": 0.984,
+      "frameWidth": 390,
+      "frameHeight": 309,
+      "originX": 0.428,
+      "originY": 0.902,
+      "bodyRatio": 0.87,
       "height": 150,
-      "small": "game/small/hero_geunchogo_sheet.webp"
+      "small": "game/small/hero_geunchogo_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_geunchogo_skills16": {
       "file": "game/hero_geunchogo_skills16.webp",
       "frames": 16,
-      "frameWidth": 334,
-      "frameHeight": 290,
-      "originX": 0.332,
-      "originY": 1,
-      "bodyRatio": 0.725,
+      "frameWidth": 431,
+      "frameHeight": 440,
+      "originX": 0.455,
+      "originY": 0.861,
+      "bodyRatio": 0.611,
       "height": 150,
-      "small": "game/small/hero_geunchogo_skills16.webp"
+      "small": "game/small/hero_geunchogo_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_geunchogo_stand5": {
+      "file": "game/hero_geunchogo_stand5.webp",
+      "frames": 5,
+      "frameWidth": 244,
+      "frameHeight": 310,
+      "originX": 0.467,
+      "originY": 0.899,
+      "bodyRatio": 0.867,
+      "height": 150,
+      "small": "game/small/hero_geunchogo_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_geunchogo_walk": {
       "file": "game/hero_geunchogo_walk.webp",
@@ -1036,36 +1157,55 @@
     "hero_gimyusin_attack8": {
       "file": "game/hero_gimyusin_attack8.webp",
       "frames": 8,
-      "frameWidth": 483,
-      "frameHeight": 263,
-      "originX": 0.5,
-      "originY": 0.99,
-      "bodyRatio": 0.988,
+      "frameWidth": 363,
+      "frameHeight": 356,
+      "originX": 0.475,
+      "originY": 0.934,
+      "bodyRatio": 0.755,
       "height": 150,
-      "small": "game/small/hero_gimyusin_attack8.webp"
+      "small": "game/small/hero_gimyusin_attack8.webp",
+      "model": true
     },
     "hero_gimyusin_back8": {
       "file": "game/hero_gimyusin_back8.webp",
       "frames": 8,
-      "frameWidth": 231,
-      "frameHeight": 242,
-      "originX": 0.5,
-      "originY": 0.999,
-      "bodyRatio": 0.866,
+      "frameWidth": 217,
+      "frameHeight": 277,
+      "originX": 0.495,
+      "originY": 0.933,
+      "bodyRatio": 0.97,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_gimyusin_back8.webp"
+      "small": "game/small/hero_gimyusin_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_gimyusin_backside8": {
+      "file": "game/hero_gimyusin_backside8.webp",
+      "frames": 8,
+      "frameWidth": 280,
+      "frameHeight": 290,
+      "originX": 0.591,
+      "originY": 0.884,
+      "bodyRatio": 0.927,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_gimyusin_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gimyusin_death8": {
       "file": "game/hero_gimyusin_death8.webp",
       "frames": 8,
-      "frameWidth": 161,
-      "frameHeight": 244,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 1.064,
+      "frameWidth": 214,
+      "frameHeight": 285,
+      "originX": 0.535,
+      "originY": 0.885,
+      "bodyRatio": 0.943,
       "height": 150,
-      "small": "game/small/hero_gimyusin_death8.webp"
+      "small": "game/small/hero_gimyusin_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gimyusin_face": {
       "file": "game/hero_gimyusin_face.webp"
@@ -1073,25 +1213,43 @@
     "hero_gimyusin_front8": {
       "file": "game/hero_gimyusin_front8.webp",
       "frames": 8,
-      "frameWidth": 198,
-      "frameHeight": 239,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.877,
+      "frameWidth": 196,
+      "frameHeight": 269,
+      "originX": 0.661,
+      "originY": 0.934,
+      "bodyRatio": 0.999,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_gimyusin_front8.webp"
+      "small": "game/small/hero_gimyusin_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_gimyusin_frontside8": {
+      "file": "game/hero_gimyusin_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 244,
+      "frameHeight": 268,
+      "originX": 0.596,
+      "originY": 0.938,
+      "bodyRatio": 1.003,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_gimyusin_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gimyusin_hurt8": {
       "file": "game/hero_gimyusin_hurt8.webp",
       "frames": 8,
-      "frameWidth": 245,
-      "frameHeight": 261,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.997,
+      "frameWidth": 206,
+      "frameHeight": 288,
+      "originX": 0.57,
+      "originY": 0.887,
+      "bodyRatio": 0.933,
       "height": 150,
-      "small": "game/small/hero_gimyusin_hurt8.webp"
+      "small": "game/small/hero_gimyusin_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gimyusin_motion": {
       "file": "game/hero_gimyusin_motion.webp",
@@ -1110,36 +1268,54 @@
     "hero_gimyusin_run8": {
       "file": "game/hero_gimyusin_run8.webp",
       "frames": 8,
-      "frameWidth": 366,
-      "frameHeight": 312,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.833,
+      "frameWidth": 285,
+      "frameHeight": 279,
+      "originX": 0.591,
+      "originY": 0.904,
+      "bodyRatio": 0.963,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_gimyusin_run8.webp"
+      "small": "game/small/hero_gimyusin_run8.webp",
+      "model": true
     },
     "hero_gimyusin_sheet": {
       "file": "game/hero_gimyusin_sheet.webp",
       "frames": 5,
-      "frameWidth": 279,
-      "frameHeight": 261,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.996,
+      "frameWidth": 352,
+      "frameHeight": 370,
+      "originX": 0.493,
+      "originY": 0.933,
+      "bodyRatio": 0.726,
       "height": 150,
-      "small": "game/small/hero_gimyusin_sheet.webp"
+      "small": "game/small/hero_gimyusin_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gimyusin_skills16": {
       "file": "game/hero_gimyusin_skills16.webp",
       "frames": 16,
-      "frameWidth": 227,
-      "frameHeight": 228,
-      "originX": 0.368,
-      "originY": 1,
-      "bodyRatio": 0.919,
+      "frameWidth": 362,
+      "frameHeight": 374,
+      "originX": 0.488,
+      "originY": 0.926,
+      "bodyRatio": 0.719,
       "height": 150,
-      "small": "game/small/hero_gimyusin_skills16.webp"
+      "small": "game/small/hero_gimyusin_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_gimyusin_stand5": {
+      "file": "game/hero_gimyusin_stand5.webp",
+      "frames": 5,
+      "frameWidth": 207,
+      "frameHeight": 284,
+      "originX": 0.519,
+      "originY": 0.91,
+      "bodyRatio": 0.946,
+      "height": 150,
+      "small": "game/small/hero_gimyusin_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gimyusin_walk": {
       "file": "game/hero_gimyusin_walk.webp",
@@ -1154,36 +1330,55 @@
     "hero_gogugwon_attack8": {
       "file": "game/hero_gogugwon_attack8.webp",
       "frames": 8,
-      "frameWidth": 340,
-      "frameHeight": 260,
-      "originX": 0.5,
-      "originY": 0.994,
-      "bodyRatio": 1,
+      "frameWidth": 311,
+      "frameHeight": 338,
+      "originX": 0.394,
+      "originY": 0.942,
+      "bodyRatio": 0.795,
       "height": 150,
-      "small": "game/small/hero_gogugwon_attack8.webp"
+      "small": "game/small/hero_gogugwon_attack8.webp",
+      "model": true
     },
     "hero_gogugwon_back8": {
       "file": "game/hero_gogugwon_back8.webp",
       "frames": 8,
-      "frameWidth": 165,
-      "frameHeight": 201,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 1.046,
+      "frameWidth": 183,
+      "frameHeight": 277,
+      "originX": 0.418,
+      "originY": 0.936,
+      "bodyRatio": 0.97,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_gogugwon_back8.webp"
+      "small": "game/small/hero_gogugwon_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_gogugwon_backside8": {
+      "file": "game/hero_gogugwon_backside8.webp",
+      "frames": 8,
+      "frameWidth": 234,
+      "frameHeight": 278,
+      "originX": 0.506,
+      "originY": 0.918,
+      "bodyRatio": 0.967,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_gogugwon_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gogugwon_death8": {
       "file": "game/hero_gogugwon_death8.webp",
       "frames": 8,
-      "frameWidth": 147,
-      "frameHeight": 246,
-      "originX": 0.5,
-      "originY": 0.988,
-      "bodyRatio": 1.059,
+      "frameWidth": 204,
+      "frameHeight": 274,
+      "originX": 0.522,
+      "originY": 0.906,
+      "bodyRatio": 0.981,
       "height": 150,
-      "small": "game/small/hero_gogugwon_death8.webp"
+      "small": "game/small/hero_gogugwon_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gogugwon_face": {
       "file": "game/hero_gogugwon_face.webp"
@@ -1191,34 +1386,43 @@
     "hero_gogugwon_front8": {
       "file": "game/hero_gogugwon_front8.webp",
       "frames": 8,
-      "frameWidth": 152,
-      "frameHeight": 193,
-      "originX": 0.5,
-      "originY": 0.994,
-      "bodyRatio": 1.091,
+      "frameWidth": 193,
+      "frameHeight": 260,
+      "originX": 0.65,
+      "originY": 0.921,
+      "bodyRatio": 1.034,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_gogugwon_front8.webp"
+      "small": "game/small/hero_gogugwon_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_gogugwon_frontside8": {
+      "file": "game/hero_gogugwon_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 216,
+      "frameHeight": 262,
+      "originX": 0.535,
+      "originY": 0.925,
+      "bodyRatio": 1.026,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_gogugwon_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gogugwon_hurt8": {
       "file": "game/hero_gogugwon_hurt8.webp",
       "frames": 8,
-      "frameWidth": 200,
-      "frameHeight": 291,
-      "originX": 0.5,
-      "originY": 0.997,
-      "bodyRatio": 0.894,
+      "frameWidth": 178,
+      "frameHeight": 277,
+      "originX": 0.514,
+      "originY": 0.907,
+      "bodyRatio": 0.97,
       "height": 150,
-      "play": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        7
-      ],
-      "small": "game/small/hero_gogugwon_hurt8.webp"
+      "small": "game/small/hero_gogugwon_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gogugwon_ref": {
       "file": "game/hero_gogugwon_ref.webp"
@@ -1226,25 +1430,41 @@
     "hero_gogugwon_run8": {
       "file": "game/hero_gogugwon_run8.webp",
       "frames": 8,
-      "frameWidth": 255,
-      "frameHeight": 258,
-      "originX": 0.5,
-      "originY": 0.999,
-      "bodyRatio": 1.007,
+      "frameWidth": 239,
+      "frameHeight": 263,
+      "originX": 0.508,
+      "originY": 0.94,
+      "bodyRatio": 1.022,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_gogugwon_run8.webp"
+      "small": "game/small/hero_gogugwon_run8.webp",
+      "model": true
     },
     "hero_gogugwon_sheet": {
       "file": "game/hero_gogugwon_sheet.webp",
       "frames": 5,
-      "frameWidth": 340,
-      "frameHeight": 260,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.998,
+      "frameWidth": 295,
+      "frameHeight": 340,
+      "originX": 0.405,
+      "originY": 0.945,
+      "bodyRatio": 0.791,
       "height": 150,
-      "small": "game/small/hero_gogugwon_sheet.webp"
+      "small": "game/small/hero_gogugwon_sheet.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_gogugwon_stand5": {
+      "file": "game/hero_gogugwon_stand5.webp",
+      "frames": 5,
+      "frameWidth": 153,
+      "frameHeight": 272,
+      "originX": 0.526,
+      "originY": 0.931,
+      "bodyRatio": 0.988,
+      "height": 150,
+      "small": "game/small/hero_gogugwon_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gogugwon_walk": {
       "file": "game/hero_gogugwon_walk.webp",
@@ -1259,36 +1479,55 @@
     "hero_goi_attack8": {
       "file": "game/hero_goi_attack8.webp",
       "frames": 8,
-      "frameWidth": 227,
+      "frameWidth": 215,
       "frameHeight": 261,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.997,
+      "originX": 0.491,
+      "originY": 0.967,
+      "bodyRatio": 1.03,
       "height": 150,
-      "small": "game/small/hero_goi_attack8.webp"
+      "small": "game/small/hero_goi_attack8.webp",
+      "model": true
     },
     "hero_goi_back8": {
       "file": "game/hero_goi_back8.webp",
       "frames": 8,
-      "frameWidth": 141,
-      "frameHeight": 192,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.095,
+      "frameWidth": 157,
+      "frameHeight": 274,
+      "originX": 0.468,
+      "originY": 0.95,
+      "bodyRatio": 0.981,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_goi_back8.webp"
+      "small": "game/small/hero_goi_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_goi_backside8": {
+      "file": "game/hero_goi_backside8.webp",
+      "frames": 8,
+      "frameWidth": 210,
+      "frameHeight": 270,
+      "originX": 0.502,
+      "originY": 0.957,
+      "bodyRatio": 0.996,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_goi_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_goi_death8": {
       "file": "game/hero_goi_death8.webp",
       "frames": 8,
-      "frameWidth": 289,
-      "frameHeight": 245,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.06,
+      "frameWidth": 200,
+      "frameHeight": 263,
+      "originX": 0.528,
+      "originY": 0.948,
+      "bodyRatio": 1.022,
       "height": 150,
-      "small": "game/small/hero_goi_death8.webp"
+      "small": "game/small/hero_goi_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_goi_face": {
       "file": "game/hero_goi_face.webp"
@@ -1296,25 +1535,43 @@
     "hero_goi_front8": {
       "file": "game/hero_goi_front8.webp",
       "frames": 8,
-      "frameWidth": 145,
-      "frameHeight": 203,
+      "frameWidth": 141,
+      "frameHeight": 264,
       "originX": 0.5,
-      "originY": 0.968,
-      "bodyRatio": 1.035,
+      "originY": 0.94,
+      "bodyRatio": 1.018,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_goi_front8.webp"
+      "small": "game/small/hero_goi_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_goi_frontside8": {
+      "file": "game/hero_goi_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 188,
+      "frameHeight": 266,
+      "originX": 0.508,
+      "originY": 0.941,
+      "bodyRatio": 1.011,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_goi_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_goi_hurt8": {
       "file": "game/hero_goi_hurt8.webp",
       "frames": 8,
-      "frameWidth": 227,
-      "frameHeight": 261,
+      "frameWidth": 187,
+      "frameHeight": 264,
       "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.997,
+      "originY": 0.956,
+      "bodyRatio": 1.018,
       "height": 150,
-      "small": "game/small/hero_goi_hurt8.webp"
+      "small": "game/small/hero_goi_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_goi_motion": {
       "file": "game/hero_goi_motion.webp",
@@ -1333,36 +1590,54 @@
     "hero_goi_run8": {
       "file": "game/hero_goi_run8.webp",
       "frames": 8,
-      "frameWidth": 243,
-      "frameHeight": 243,
-      "originX": 0.5,
-      "originY": 0.997,
-      "bodyRatio": 1.071,
+      "frameWidth": 214,
+      "frameHeight": 267,
+      "originX": 0.507,
+      "originY": 0.949,
+      "bodyRatio": 1.007,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_goi_run8.webp"
+      "small": "game/small/hero_goi_run8.webp",
+      "model": true
     },
     "hero_goi_sheet": {
       "file": "game/hero_goi_sheet.webp",
       "frames": 5,
-      "frameWidth": 226,
-      "frameHeight": 268,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.971,
+      "frameWidth": 206,
+      "frameHeight": 280,
+      "originX": 0.512,
+      "originY": 0.955,
+      "bodyRatio": 0.96,
       "height": 150,
-      "small": "game/small/hero_goi_sheet.webp"
+      "small": "game/small/hero_goi_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_goi_skills16": {
       "file": "game/hero_goi_skills16.webp",
       "frames": 16,
-      "frameWidth": 239,
-      "frameHeight": 245,
-      "originX": 0.474,
-      "originY": 1,
-      "bodyRatio": 0.858,
+      "frameWidth": 306,
+      "frameHeight": 318,
+      "originX": 0.381,
+      "originY": 0.888,
+      "bodyRatio": 0.845,
       "height": 150,
-      "small": "game/small/hero_goi_skills16.webp"
+      "small": "game/small/hero_goi_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_goi_stand5": {
+      "file": "game/hero_goi_stand5.webp",
+      "frames": 5,
+      "frameWidth": 170,
+      "frameHeight": 268,
+      "originX": 0.456,
+      "originY": 0.941,
+      "bodyRatio": 1.003,
+      "height": 150,
+      "small": "game/small/hero_goi_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_goi_walk": {
       "file": "game/hero_goi_walk.webp",
@@ -1398,45 +1673,55 @@
     "hero_gwanggaeto_attack8": {
       "file": "game/hero_gwanggaeto_attack8.webp",
       "frames": 8,
-      "frameWidth": 470,
-      "frameHeight": 272,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.957,
+      "frameWidth": 476,
+      "frameHeight": 292,
+      "originX": 0.373,
+      "originY": 0.946,
+      "bodyRatio": 0.921,
       "height": 150,
-      "small": "game/small/hero_gwanggaeto_attack8.webp"
+      "small": "game/small/hero_gwanggaeto_attack8.webp",
+      "model": true
     },
     "hero_gwanggaeto_back8": {
       "file": "game/hero_gwanggaeto_back8.webp",
       "frames": 8,
-      "frameWidth": 173,
-      "frameHeight": 230,
+      "frameWidth": 243,
+      "frameHeight": 300,
       "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 0.914,
+      "originY": 0.947,
+      "bodyRatio": 0.896,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_gwanggaeto_back8.webp"
+      "small": "game/small/hero_gwanggaeto_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_gwanggaeto_backside8": {
+      "file": "game/hero_gwanggaeto_backside8.webp",
+      "frames": 8,
+      "frameWidth": 396,
+      "frameHeight": 296,
+      "originX": 0.456,
+      "originY": 0.956,
+      "bodyRatio": 0.908,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_gwanggaeto_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gwanggaeto_death8": {
       "file": "game/hero_gwanggaeto_death8.webp",
       "frames": 8,
-      "frameWidth": 322,
-      "frameHeight": 271,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.96,
+      "frameWidth": 261,
+      "frameHeight": 311,
+      "originX": 0.592,
+      "originY": 0.93,
+      "bodyRatio": 0.864,
       "height": 150,
-      "play": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        6,
-        7
-      ],
-      "small": "game/small/hero_gwanggaeto_death8.webp"
+      "small": "game/small/hero_gwanggaeto_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gwanggaeto_face": {
       "file": "game/hero_gwanggaeto_face.webp"
@@ -1444,25 +1729,43 @@
     "hero_gwanggaeto_front8": {
       "file": "game/hero_gwanggaeto_front8.webp",
       "frames": 8,
-      "frameWidth": 146,
-      "frameHeight": 226,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 0.927,
+      "frameWidth": 185,
+      "frameHeight": 286,
+      "originX": 0.597,
+      "originY": 0.934,
+      "bodyRatio": 0.94,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_gwanggaeto_front8.webp"
+      "small": "game/small/hero_gwanggaeto_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_gwanggaeto_frontside8": {
+      "file": "game/hero_gwanggaeto_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 268,
+      "frameHeight": 291,
+      "originX": 0.599,
+      "originY": 0.935,
+      "bodyRatio": 0.924,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_gwanggaeto_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gwanggaeto_hurt8": {
       "file": "game/hero_gwanggaeto_hurt8.webp",
       "frames": 8,
-      "frameWidth": 250,
-      "frameHeight": 291,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.895,
+      "frameWidth": 265,
+      "frameHeight": 315,
+      "originX": 0.628,
+      "originY": 0.934,
+      "bodyRatio": 0.853,
       "height": 150,
-      "small": "game/small/hero_gwanggaeto_hurt8.webp"
+      "small": "game/small/hero_gwanggaeto_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gwanggaeto_motion": {
       "file": "game/hero_gwanggaeto_motion.webp",
@@ -1481,36 +1784,54 @@
     "hero_gwanggaeto_run8": {
       "file": "game/hero_gwanggaeto_run8.webp",
       "frames": 8,
-      "frameWidth": 310,
-      "frameHeight": 269,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.965,
+      "frameWidth": 361,
+      "frameHeight": 294,
+      "originX": 0.519,
+      "originY": 0.943,
+      "bodyRatio": 0.914,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_gwanggaeto_run8.webp"
+      "small": "game/small/hero_gwanggaeto_run8.webp",
+      "model": true
     },
     "hero_gwanggaeto_sheet": {
       "file": "game/hero_gwanggaeto_sheet.webp",
       "frames": 5,
-      "frameWidth": 317,
-      "frameHeight": 290,
-      "originX": 0.5,
-      "originY": 0.976,
-      "bodyRatio": 0.896,
+      "frameWidth": 459,
+      "frameHeight": 431,
+      "originX": 0.393,
+      "originY": 0.968,
+      "bodyRatio": 0.624,
       "height": 150,
-      "small": "game/small/hero_gwanggaeto_sheet.webp"
+      "small": "game/small/hero_gwanggaeto_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gwanggaeto_skills16": {
       "file": "game/hero_gwanggaeto_skills16.webp",
       "frames": 16,
-      "frameWidth": 444,
-      "frameHeight": 269,
-      "originX": 0.315,
-      "originY": 1,
-      "bodyRatio": 0.781,
+      "frameWidth": 500,
+      "frameHeight": 391,
+      "originX": 0.433,
+      "originY": 0.957,
+      "bodyRatio": 0.617,
       "height": 150,
-      "small": "game/small/hero_gwanggaeto_skills16.webp"
+      "small": "game/small/hero_gwanggaeto_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_gwanggaeto_stand5": {
+      "file": "game/hero_gwanggaeto_stand5.webp",
+      "frames": 5,
+      "frameWidth": 228,
+      "frameHeight": 331,
+      "originX": 0.485,
+      "originY": 0.949,
+      "bodyRatio": 0.812,
+      "height": 150,
+      "small": "game/small/hero_gwanggaeto_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_gwanggaeto_walk": {
       "file": "game/hero_gwanggaeto_walk.webp",
@@ -1536,36 +1857,55 @@
     "hero_jangsu_attack8": {
       "file": "game/hero_jangsu_attack8.webp",
       "frames": 8,
-      "frameWidth": 265,
-      "frameHeight": 285,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.912,
+      "frameWidth": 304,
+      "frameHeight": 276,
+      "originX": 0.368,
+      "originY": 0.963,
+      "bodyRatio": 0.974,
       "height": 150,
-      "small": "game/small/hero_jangsu_attack8.webp"
+      "small": "game/small/hero_jangsu_attack8.webp",
+      "model": true
     },
     "hero_jangsu_back8": {
       "file": "game/hero_jangsu_back8.webp",
       "frames": 8,
-      "frameWidth": 167,
-      "frameHeight": 225,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.934,
+      "frameWidth": 146,
+      "frameHeight": 272,
+      "originX": 0.493,
+      "originY": 0.948,
+      "bodyRatio": 0.988,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_jangsu_back8.webp"
+      "small": "game/small/hero_jangsu_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_jangsu_backside8": {
+      "file": "game/hero_jangsu_backside8.webp",
+      "frames": 8,
+      "frameWidth": 216,
+      "frameHeight": 268,
+      "originX": 0.5,
+      "originY": 0.954,
+      "bodyRatio": 1.003,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_jangsu_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jangsu_death8": {
       "file": "game/hero_jangsu_death8.webp",
       "frames": 8,
-      "frameWidth": 306,
-      "frameHeight": 247,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.051,
+      "frameWidth": 214,
+      "frameHeight": 282,
+      "originX": 0.477,
+      "originY": 0.886,
+      "bodyRatio": 0.953,
       "height": 150,
-      "small": "game/small/hero_jangsu_death8.webp"
+      "small": "game/small/hero_jangsu_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jangsu_face": {
       "file": "game/hero_jangsu_face.webp"
@@ -1573,25 +1913,43 @@
     "hero_jangsu_front8": {
       "file": "game/hero_jangsu_front8.webp",
       "frames": 8,
-      "frameWidth": 172,
-      "frameHeight": 203,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 1.035,
+      "frameWidth": 152,
+      "frameHeight": 268,
+      "originX": 0.447,
+      "originY": 0.928,
+      "bodyRatio": 1.003,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_jangsu_front8.webp"
+      "small": "game/small/hero_jangsu_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_jangsu_frontside8": {
+      "file": "game/hero_jangsu_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 191,
+      "frameHeight": 268,
+      "originX": 0.497,
+      "originY": 0.932,
+      "bodyRatio": 1.003,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_jangsu_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jangsu_hurt8": {
       "file": "game/hero_jangsu_hurt8.webp",
       "frames": 8,
-      "frameWidth": 259,
-      "frameHeight": 288,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.902,
+      "frameWidth": 184,
+      "frameHeight": 264,
+      "originX": 0.478,
+      "originY": 0.954,
+      "bodyRatio": 1.018,
       "height": 150,
-      "small": "game/small/hero_jangsu_hurt8.webp"
+      "small": "game/small/hero_jangsu_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jangsu_motion": {
       "file": "game/hero_jangsu_motion.webp",
@@ -1610,36 +1968,54 @@
     "hero_jangsu_run8": {
       "file": "game/hero_jangsu_run8.webp",
       "frames": 8,
-      "frameWidth": 240,
-      "frameHeight": 247,
+      "frameWidth": 220,
+      "frameHeight": 266,
       "originX": 0.5,
-      "originY": 0.99,
-      "bodyRatio": 1.054,
+      "originY": 0.946,
+      "bodyRatio": 1.01,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_jangsu_run8.webp"
+      "small": "game/small/hero_jangsu_run8.webp",
+      "model": true
     },
     "hero_jangsu_sheet": {
       "file": "game/hero_jangsu_sheet.webp",
       "frames": 5,
-      "frameWidth": 226,
-      "frameHeight": 279,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 0.932,
+      "frameWidth": 223,
+      "frameHeight": 293,
+      "originX": 0.511,
+      "originY": 0.897,
+      "bodyRatio": 0.917,
       "height": 150,
-      "small": "game/small/hero_jangsu_sheet.webp"
+      "small": "game/small/hero_jangsu_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jangsu_skills16": {
       "file": "game/hero_jangsu_skills16.webp",
       "frames": 16,
-      "frameWidth": 194,
-      "frameHeight": 268,
-      "originX": 0.452,
-      "originY": 1,
-      "bodyRatio": 0.784,
+      "frameWidth": 299,
+      "frameHeight": 312,
+      "originX": 0.405,
+      "originY": 0.954,
+      "bodyRatio": 0.861,
       "height": 150,
-      "small": "game/small/hero_jangsu_skills16.webp"
+      "small": "game/small/hero_jangsu_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_jangsu_stand5": {
+      "file": "game/hero_jangsu_stand5.webp",
+      "frames": 5,
+      "frameWidth": 146,
+      "frameHeight": 271,
+      "originX": 0.5,
+      "originY": 0.933,
+      "bodyRatio": 0.992,
+      "height": 150,
+      "small": "game/small/hero_jangsu_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jangsu_walk": {
       "file": "game/hero_jangsu_walk.webp",
@@ -1665,45 +2041,55 @@
     "hero_jinheung_attack8": {
       "file": "game/hero_jinheung_attack8.webp",
       "frames": 8,
-      "frameWidth": 388,
-      "frameHeight": 262,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.991,
+      "frameWidth": 361,
+      "frameHeight": 344,
+      "originX": 0.467,
+      "originY": 0.922,
+      "bodyRatio": 0.781,
       "height": 150,
-      "small": "game/small/hero_jinheung_attack8.webp"
+      "small": "game/small/hero_jinheung_attack8.webp",
+      "model": true
     },
     "hero_jinheung_back8": {
       "file": "game/hero_jinheung_back8.webp",
       "frames": 8,
-      "frameWidth": 271,
-      "frameHeight": 204,
+      "frameWidth": 215,
+      "frameHeight": 277,
       "originX": 0.5,
-      "originY": 0.988,
-      "bodyRatio": 1.029,
+      "originY": 0.936,
+      "bodyRatio": 0.97,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_jinheung_back8.webp"
+      "small": "game/small/hero_jinheung_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_jinheung_backside8": {
+      "file": "game/hero_jinheung_backside8.webp",
+      "frames": 8,
+      "frameWidth": 276,
+      "frameHeight": 290,
+      "originX": 0.596,
+      "originY": 0.884,
+      "bodyRatio": 0.927,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_jinheung_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jinheung_death8": {
       "file": "game/hero_jinheung_death8.webp",
       "frames": 8,
-      "frameWidth": 274,
-      "frameHeight": 243,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.072,
+      "frameWidth": 209,
+      "frameHeight": 282,
+      "originX": 0.548,
+      "originY": 0.888,
+      "bodyRatio": 0.953,
       "height": 150,
-      "play": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        6,
-        7
-      ],
-      "small": "game/small/hero_jinheung_death8.webp"
+      "small": "game/small/hero_jinheung_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jinheung_face": {
       "file": "game/hero_jinheung_face.webp"
@@ -1711,25 +2097,43 @@
     "hero_jinheung_front8": {
       "file": "game/hero_jinheung_front8.webp",
       "frames": 8,
-      "frameWidth": 152,
-      "frameHeight": 195,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 1.079,
+      "frameWidth": 192,
+      "frameHeight": 264,
+      "originX": 0.654,
+      "originY": 0.926,
+      "bodyRatio": 1.018,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_jinheung_front8.webp"
+      "small": "game/small/hero_jinheung_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_jinheung_frontside8": {
+      "file": "game/hero_jinheung_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 242,
+      "frameHeight": 264,
+      "originX": 0.601,
+      "originY": 0.933,
+      "bodyRatio": 1.018,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_jinheung_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jinheung_hurt8": {
       "file": "game/hero_jinheung_hurt8.webp",
       "frames": 8,
-      "frameWidth": 262,
-      "frameHeight": 267,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.973,
+      "frameWidth": 201,
+      "frameHeight": 287,
+      "originX": 0.585,
+      "originY": 0.886,
+      "bodyRatio": 0.937,
       "height": 150,
-      "small": "game/small/hero_jinheung_hurt8.webp"
+      "small": "game/small/hero_jinheung_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jinheung_motion": {
       "file": "game/hero_jinheung_motion.webp",
@@ -1748,36 +2152,54 @@
     "hero_jinheung_run8": {
       "file": "game/hero_jinheung_run8.webp",
       "frames": 8,
-      "frameWidth": 254,
-      "frameHeight": 266,
-      "originX": 0.5,
-      "originY": 0.993,
-      "bodyRatio": 0.978,
+      "frameWidth": 282,
+      "frameHeight": 277,
+      "originX": 0.598,
+      "originY": 0.904,
+      "bodyRatio": 0.97,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_jinheung_run8.webp"
+      "small": "game/small/hero_jinheung_run8.webp",
+      "model": true
     },
     "hero_jinheung_sheet": {
       "file": "game/hero_jinheung_sheet.webp",
       "frames": 5,
-      "frameWidth": 250,
-      "frameHeight": 261,
-      "originX": 0.5,
-      "originY": 0.999,
-      "bodyRatio": 0.996,
+      "frameWidth": 341,
+      "frameHeight": 279,
+      "originX": 0.474,
+      "originY": 0.912,
+      "bodyRatio": 0.963,
       "height": 150,
-      "small": "game/small/hero_jinheung_sheet.webp"
+      "small": "game/small/hero_jinheung_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jinheung_skills16": {
       "file": "game/hero_jinheung_skills16.webp",
       "frames": 16,
-      "frameWidth": 249,
-      "frameHeight": 252,
-      "originX": 0.464,
-      "originY": 1,
-      "bodyRatio": 0.832,
+      "frameWidth": 327,
+      "frameHeight": 285,
+      "originX": 0.564,
+      "originY": 0.892,
+      "bodyRatio": 0.943,
       "height": 150,
-      "small": "game/small/hero_jinheung_skills16.webp"
+      "small": "game/small/hero_jinheung_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_jinheung_stand5": {
+      "file": "game/hero_jinheung_stand5.webp",
+      "frames": 5,
+      "frameWidth": 201,
+      "frameHeight": 280,
+      "originX": 0.535,
+      "originY": 0.908,
+      "bodyRatio": 0.96,
+      "height": 150,
+      "small": "game/small/hero_jinheung_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_jinheung_walk": {
       "file": "game/hero_jinheung_walk.webp",
@@ -1803,36 +2225,55 @@
     "hero_munmu_attack8": {
       "file": "game/hero_munmu_attack8.webp",
       "frames": 8,
-      "frameWidth": 391,
-      "frameHeight": 262,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.992,
+      "frameWidth": 370,
+      "frameHeight": 366,
+      "originX": 0.464,
+      "originY": 0.933,
+      "bodyRatio": 0.734,
       "height": 150,
-      "small": "game/small/hero_munmu_attack8.webp"
+      "small": "game/small/hero_munmu_attack8.webp",
+      "model": true
     },
     "hero_munmu_back8": {
       "file": "game/hero_munmu_back8.webp",
       "frames": 8,
-      "frameWidth": 192,
-      "frameHeight": 204,
-      "originX": 0.5,
-      "originY": 0.997,
-      "bodyRatio": 1.029,
+      "frameWidth": 218,
+      "frameHeight": 277,
+      "originX": 0.489,
+      "originY": 0.933,
+      "bodyRatio": 0.97,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_munmu_back8.webp"
+      "small": "game/small/hero_munmu_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_munmu_backside8": {
+      "file": "game/hero_munmu_backside8.webp",
+      "frames": 8,
+      "frameWidth": 286,
+      "frameHeight": 287,
+      "originX": 0.572,
+      "originY": 0.883,
+      "bodyRatio": 0.937,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_munmu_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_munmu_death8": {
       "file": "game/hero_munmu_death8.webp",
       "frames": 8,
-      "frameWidth": 261,
-      "frameHeight": 242,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.073,
+      "frameWidth": 217,
+      "frameHeight": 280,
+      "originX": 0.514,
+      "originY": 0.883,
+      "bodyRatio": 0.96,
       "height": 150,
-      "small": "game/small/hero_munmu_death8.webp"
+      "small": "game/small/hero_munmu_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_munmu_face": {
       "file": "game/hero_munmu_face.webp"
@@ -1841,24 +2282,42 @@
       "file": "game/hero_munmu_front8.webp",
       "frames": 8,
       "frameWidth": 198,
-      "frameHeight": 216,
-      "originX": 0.5,
-      "originY": 0.988,
-      "bodyRatio": 0.972,
+      "frameHeight": 267,
+      "originX": 0.664,
+      "originY": 0.908,
+      "bodyRatio": 1.007,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_munmu_front8.webp"
+      "small": "game/small/hero_munmu_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_munmu_frontside8": {
+      "file": "game/hero_munmu_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 250,
+      "frameHeight": 267,
+      "originX": 0.578,
+      "originY": 0.915,
+      "bodyRatio": 1.007,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_munmu_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_munmu_hurt8": {
       "file": "game/hero_munmu_hurt8.webp",
       "frames": 8,
-      "frameWidth": 287,
-      "frameHeight": 271,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.961,
+      "frameWidth": 207,
+      "frameHeight": 283,
+      "originX": 0.553,
+      "originY": 0.885,
+      "bodyRatio": 0.95,
       "height": 150,
-      "small": "game/small/hero_munmu_hurt8.webp"
+      "small": "game/small/hero_munmu_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_munmu_motion": {
       "file": "game/hero_munmu_motion.webp",
@@ -1877,36 +2336,54 @@
     "hero_munmu_run8": {
       "file": "game/hero_munmu_run8.webp",
       "frames": 8,
-      "frameWidth": 281,
-      "frameHeight": 276,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.941,
+      "frameWidth": 293,
+      "frameHeight": 274,
+      "originX": 0.572,
+      "originY": 0.903,
+      "bodyRatio": 0.981,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_munmu_run8.webp"
+      "small": "game/small/hero_munmu_run8.webp",
+      "model": true
     },
     "hero_munmu_sheet": {
       "file": "game/hero_munmu_sheet.webp",
       "frames": 5,
-      "frameWidth": 291,
-      "frameHeight": 261,
-      "originX": 0.5,
-      "originY": 0.999,
-      "bodyRatio": 0.996,
+      "frameWidth": 368,
+      "frameHeight": 297,
+      "originX": 0.496,
+      "originY": 0.937,
+      "bodyRatio": 0.905,
       "height": 150,
-      "small": "game/small/hero_munmu_sheet.webp"
+      "small": "game/small/hero_munmu_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_munmu_skills16": {
       "file": "game/hero_munmu_skills16.webp",
       "frames": 16,
-      "frameWidth": 267,
-      "frameHeight": 268,
-      "originX": 0.332,
-      "originY": 1,
-      "bodyRatio": 0.784,
+      "frameWidth": 399,
+      "frameHeight": 383,
+      "originX": 0.477,
+      "originY": 0.923,
+      "bodyRatio": 0.702,
       "height": 150,
-      "small": "game/small/hero_munmu_skills16.webp"
+      "small": "game/small/hero_munmu_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_munmu_stand5": {
+      "file": "game/hero_munmu_stand5.webp",
+      "frames": 5,
+      "frameWidth": 181,
+      "frameHeight": 274,
+      "originX": 0.622,
+      "originY": 0.921,
+      "bodyRatio": 0.981,
+      "height": 150,
+      "small": "game/small/hero_munmu_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_munmu_walk": {
       "file": "game/hero_munmu_walk.webp",
@@ -1932,36 +2409,55 @@
     "hero_muryeong_attack8": {
       "file": "game/hero_muryeong_attack8.webp",
       "frames": 8,
-      "frameWidth": 196,
-      "frameHeight": 261,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.996,
+      "frameWidth": 286,
+      "frameHeight": 359,
+      "originX": 0.372,
+      "originY": 0.932,
+      "bodyRatio": 0.749,
       "height": 150,
-      "small": "game/small/hero_muryeong_attack8.webp"
+      "small": "game/small/hero_muryeong_attack8.webp",
+      "model": true
     },
     "hero_muryeong_back8": {
       "file": "game/hero_muryeong_back8.webp",
       "frames": 8,
-      "frameWidth": 139,
-      "frameHeight": 196,
-      "originX": 0.5,
-      "originY": 0.992,
-      "bodyRatio": 1.074,
+      "frameWidth": 208,
+      "frameHeight": 286,
+      "originX": 0.459,
+      "originY": 0.953,
+      "bodyRatio": 0.94,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_muryeong_back8.webp"
+      "small": "game/small/hero_muryeong_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_muryeong_backside8": {
+      "file": "game/hero_muryeong_backside8.webp",
+      "frames": 8,
+      "frameWidth": 241,
+      "frameHeight": 282,
+      "originX": 0.446,
+      "originY": 0.949,
+      "bodyRatio": 0.953,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_muryeong_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muryeong_death8": {
       "file": "game/hero_muryeong_death8.webp",
       "frames": 8,
-      "frameWidth": 306,
-      "frameHeight": 263,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.99,
+      "frameWidth": 213,
+      "frameHeight": 287,
+      "originX": 0.533,
+      "originY": 0.912,
+      "bodyRatio": 0.937,
       "height": 150,
-      "small": "game/small/hero_muryeong_death8.webp"
+      "small": "game/small/hero_muryeong_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muryeong_face": {
       "file": "game/hero_muryeong_face.webp"
@@ -1970,24 +2466,42 @@
       "file": "game/hero_muryeong_front8.webp",
       "frames": 8,
       "frameWidth": 179,
-      "frameHeight": 197,
-      "originX": 0.5,
-      "originY": 0.991,
-      "bodyRatio": 1.066,
+      "frameHeight": 271,
+      "originX": 0.528,
+      "originY": 0.944,
+      "bodyRatio": 0.992,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_muryeong_front8.webp"
+      "small": "game/small/hero_muryeong_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_muryeong_frontside8": {
+      "file": "game/hero_muryeong_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 197,
+      "frameHeight": 274,
+      "originX": 0.51,
+      "originY": 0.944,
+      "bodyRatio": 0.981,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_muryeong_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muryeong_hurt8": {
       "file": "game/hero_muryeong_hurt8.webp",
       "frames": 8,
-      "frameWidth": 224,
-      "frameHeight": 260,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1,
+      "frameWidth": 214,
+      "frameHeight": 288,
+      "originX": 0.54,
+      "originY": 0.919,
+      "bodyRatio": 0.933,
       "height": 150,
-      "small": "game/small/hero_muryeong_hurt8.webp"
+      "small": "game/small/hero_muryeong_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muryeong_motion": {
       "file": "game/hero_muryeong_motion.webp",
@@ -2006,36 +2520,54 @@
     "hero_muryeong_run8": {
       "file": "game/hero_muryeong_run8.webp",
       "frames": 8,
-      "frameWidth": 207,
-      "frameHeight": 243,
-      "originX": 0.5,
-      "originY": 0.991,
-      "bodyRatio": 1.07,
+      "frameWidth": 215,
+      "frameHeight": 275,
+      "originX": 0.505,
+      "originY": 0.955,
+      "bodyRatio": 0.978,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_muryeong_run8.webp"
+      "small": "game/small/hero_muryeong_run8.webp",
+      "model": true
     },
     "hero_muryeong_sheet": {
       "file": "game/hero_muryeong_sheet.webp",
       "frames": 5,
-      "frameWidth": 207,
-      "frameHeight": 269,
-      "originX": 0.5,
-      "originY": 0.97,
-      "bodyRatio": 0.967,
+      "frameWidth": 271,
+      "frameHeight": 288,
+      "originX": 0.386,
+      "originY": 0.919,
+      "bodyRatio": 0.933,
       "height": 150,
-      "small": "game/small/hero_muryeong_sheet.webp"
+      "small": "game/small/hero_muryeong_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muryeong_skills16": {
       "file": "game/hero_muryeong_skills16.webp",
       "frames": 16,
-      "frameWidth": 292,
-      "frameHeight": 350,
-      "originX": 0.364,
-      "originY": 1,
-      "bodyRatio": 0.6,
+      "frameWidth": 341,
+      "frameHeight": 368,
+      "originX": 0.485,
+      "originY": 0.931,
+      "bodyRatio": 0.731,
       "height": 150,
-      "small": "game/small/hero_muryeong_skills16.webp"
+      "small": "game/small/hero_muryeong_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_muryeong_stand5": {
+      "file": "game/hero_muryeong_stand5.webp",
+      "frames": 5,
+      "frameWidth": 202,
+      "frameHeight": 290,
+      "originX": 0.468,
+      "originY": 0.916,
+      "bodyRatio": 0.927,
+      "height": 150,
+      "small": "game/small/hero_muryeong_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muryeong_walk": {
       "file": "game/hero_muryeong_walk.webp",
@@ -2071,45 +2603,55 @@
     "hero_muyeol_attack8": {
       "file": "game/hero_muyeol_attack8.webp",
       "frames": 8,
-      "frameWidth": 223,
-      "frameHeight": 266,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.979,
+      "frameWidth": 232,
+      "frameHeight": 275,
+      "originX": 0.506,
+      "originY": 0.961,
+      "bodyRatio": 0.977,
       "height": 150,
-      "small": "game/small/hero_muyeol_attack8.webp"
+      "small": "game/small/hero_muyeol_attack8.webp",
+      "model": true
     },
     "hero_muyeol_back8": {
       "file": "game/hero_muyeol_back8.webp",
       "frames": 8,
-      "frameWidth": 364,
-      "frameHeight": 205,
-      "originX": 0.5,
-      "originY": 0.997,
-      "bodyRatio": 1.026,
+      "frameWidth": 184,
+      "frameHeight": 278,
+      "originX": 0.497,
+      "originY": 0.926,
+      "bodyRatio": 0.967,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_muyeol_back8.webp"
+      "small": "game/small/hero_muyeol_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_muyeol_backside8": {
+      "file": "game/hero_muyeol_backside8.webp",
+      "frames": 8,
+      "frameWidth": 246,
+      "frameHeight": 271,
+      "originX": 0.502,
+      "originY": 0.939,
+      "bodyRatio": 0.992,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_muyeol_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muyeol_death8": {
       "file": "game/hero_muyeol_death8.webp",
       "frames": 8,
-      "frameWidth": 304,
-      "frameHeight": 245,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.063,
+      "frameWidth": 220,
+      "frameHeight": 265,
+      "originX": 0.507,
+      "originY": 0.941,
+      "bodyRatio": 1.014,
       "height": 150,
-      "play": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        6,
-        7
-      ],
-      "small": "game/small/hero_muyeol_death8.webp"
+      "small": "game/small/hero_muyeol_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muyeol_face": {
       "file": "game/hero_muyeol_face.webp"
@@ -2117,25 +2659,43 @@
     "hero_muyeol_front8": {
       "file": "game/hero_muyeol_front8.webp",
       "frames": 8,
-      "frameWidth": 207,
-      "frameHeight": 196,
-      "originX": 0.5,
-      "originY": 0.999,
-      "bodyRatio": 1.073,
+      "frameWidth": 188,
+      "frameHeight": 265,
+      "originX": 0.487,
+      "originY": 0.926,
+      "bodyRatio": 1.014,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_muyeol_front8.webp"
+      "small": "game/small/hero_muyeol_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_muyeol_frontside8": {
+      "file": "game/hero_muyeol_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 217,
+      "frameHeight": 265,
+      "originX": 0.5,
+      "originY": 0.933,
+      "bodyRatio": 1.014,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_muyeol_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muyeol_hurt8": {
       "file": "game/hero_muyeol_hurt8.webp",
       "frames": 8,
-      "frameWidth": 287,
-      "frameHeight": 260,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1,
+      "frameWidth": 202,
+      "frameHeight": 266,
+      "originX": 0.463,
+      "originY": 0.949,
+      "bodyRatio": 1.011,
       "height": 150,
-      "small": "game/small/hero_muyeol_hurt8.webp"
+      "small": "game/small/hero_muyeol_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muyeol_motion": {
       "file": "game/hero_muyeol_motion.webp",
@@ -2154,36 +2714,54 @@
     "hero_muyeol_run8": {
       "file": "game/hero_muyeol_run8.webp",
       "frames": 8,
-      "frameWidth": 271,
-      "frameHeight": 250,
+      "frameWidth": 251,
+      "frameHeight": 265,
       "originX": 0.5,
-      "originY": 0.995,
-      "bodyRatio": 1.041,
+      "originY": 0.941,
+      "bodyRatio": 1.014,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_muyeol_run8.webp"
+      "small": "game/small/hero_muyeol_run8.webp",
+      "model": true
     },
     "hero_muyeol_sheet": {
       "file": "game/hero_muyeol_sheet.webp",
       "frames": 5,
-      "frameWidth": 236,
+      "frameWidth": 229,
       "frameHeight": 268,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.97,
+      "originX": 0.513,
+      "originY": 0.942,
+      "bodyRatio": 1.003,
       "height": 150,
-      "small": "game/small/hero_muyeol_sheet.webp"
+      "small": "game/small/hero_muyeol_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muyeol_skills16": {
       "file": "game/hero_muyeol_skills16.webp",
       "frames": 16,
-      "frameWidth": 310,
-      "frameHeight": 273,
-      "originX": 0.316,
-      "originY": 1,
-      "bodyRatio": 0.769,
+      "frameWidth": 321,
+      "frameHeight": 328,
+      "originX": 0.45,
+      "originY": 0.967,
+      "bodyRatio": 0.82,
       "height": 150,
-      "small": "game/small/hero_muyeol_skills16.webp"
+      "small": "game/small/hero_muyeol_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_muyeol_stand5": {
+      "file": "game/hero_muyeol_stand5.webp",
+      "frames": 5,
+      "frameWidth": 211,
+      "frameHeight": 271,
+      "originX": 0.472,
+      "originY": 0.935,
+      "bodyRatio": 0.992,
+      "height": 150,
+      "small": "game/small/hero_muyeol_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_muyeol_walk": {
       "file": "game/hero_muyeol_walk.webp",
@@ -2209,36 +2787,55 @@
     "hero_seong_attack8": {
       "file": "game/hero_seong_attack8.webp",
       "frames": 8,
-      "frameWidth": 584,
-      "frameHeight": 309,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.84,
+      "frameWidth": 433,
+      "frameHeight": 423,
+      "originX": 0.371,
+      "originY": 0.951,
+      "bodyRatio": 0.635,
       "height": 150,
-      "small": "game/small/hero_seong_attack8.webp"
+      "small": "game/small/hero_seong_attack8.webp",
+      "model": true
     },
     "hero_seong_back8": {
       "file": "game/hero_seong_back8.webp",
       "frames": 8,
-      "frameWidth": 189,
-      "frameHeight": 209,
-      "originX": 0.5,
-      "originY": 0.956,
-      "bodyRatio": 1.005,
+      "frameWidth": 217,
+      "frameHeight": 398,
+      "originX": 0.417,
+      "originY": 0.958,
+      "bodyRatio": 0.675,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_seong_back8.webp"
+      "small": "game/small/hero_seong_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_seong_backside8": {
+      "file": "game/hero_seong_backside8.webp",
+      "frames": 8,
+      "frameWidth": 325,
+      "frameHeight": 403,
+      "originX": 0.346,
+      "originY": 0.964,
+      "bodyRatio": 0.667,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_seong_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_seong_death8": {
       "file": "game/hero_seong_death8.webp",
       "frames": 8,
-      "frameWidth": 326,
-      "frameHeight": 295,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.881,
+      "frameWidth": 243,
+      "frameHeight": 432,
+      "originX": 0.442,
+      "originY": 0.941,
+      "bodyRatio": 0.622,
       "height": 150,
-      "small": "game/small/hero_seong_death8.webp"
+      "small": "game/small/hero_seong_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_seong_face": {
       "file": "game/hero_seong_face.webp"
@@ -2246,25 +2843,43 @@
     "hero_seong_front8": {
       "file": "game/hero_seong_front8.webp",
       "frames": 8,
-      "frameWidth": 163,
-      "frameHeight": 223,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.943,
+      "frameWidth": 149,
+      "frameHeight": 376,
+      "originX": 0.44,
+      "originY": 0.95,
+      "bodyRatio": 0.715,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_seong_front8.webp"
+      "small": "game/small/hero_seong_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_seong_frontside8": {
+      "file": "game/hero_seong_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 202,
+      "frameHeight": 387,
+      "originX": 0.498,
+      "originY": 0.954,
+      "bodyRatio": 0.695,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_seong_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_seong_hurt8": {
       "file": "game/hero_seong_hurt8.webp",
       "frames": 8,
-      "frameWidth": 355,
-      "frameHeight": 330,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.788,
+      "frameWidth": 224,
+      "frameHeight": 429,
+      "originX": 0.391,
+      "originY": 0.947,
+      "bodyRatio": 0.627,
       "height": 150,
-      "small": "game/small/hero_seong_hurt8.webp"
+      "small": "game/small/hero_seong_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_seong_motion": {
       "file": "game/hero_seong_motion.webp",
@@ -2283,36 +2898,54 @@
     "hero_seong_run8": {
       "file": "game/hero_seong_run8.webp",
       "frames": 8,
-      "frameWidth": 287,
-      "frameHeight": 260,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.001,
+      "frameWidth": 280,
+      "frameHeight": 395,
+      "originX": 0.413,
+      "originY": 0.96,
+      "bodyRatio": 0.68,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_seong_run8.webp"
+      "small": "game/small/hero_seong_run8.webp",
+      "model": true
     },
     "hero_seong_sheet": {
       "file": "game/hero_seong_sheet.webp",
       "frames": 5,
-      "frameWidth": 258,
-      "frameHeight": 307,
-      "originX": 0.5,
-      "originY": 0.997,
-      "bodyRatio": 0.846,
+      "frameWidth": 358,
+      "frameHeight": 478,
+      "originX": 0.3,
+      "originY": 0.953,
+      "bodyRatio": 0.562,
       "height": 150,
-      "small": "game/small/hero_seong_sheet.webp"
+      "small": "game/small/hero_seong_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_seong_skills16": {
       "file": "game/hero_seong_skills16.webp",
       "frames": 16,
-      "frameWidth": 355,
-      "frameHeight": 305,
-      "originX": 0.358,
-      "originY": 1,
-      "bodyRatio": 0.688,
+      "frameWidth": 463,
+      "frameHeight": 478,
+      "originX": 0.39,
+      "originY": 0.957,
+      "bodyRatio": 0.562,
       "height": 150,
-      "small": "game/small/hero_seong_skills16.webp"
+      "small": "game/small/hero_seong_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_seong_stand5": {
+      "file": "game/hero_seong_stand5.webp",
+      "frames": 5,
+      "frameWidth": 208,
+      "frameHeight": 357,
+      "originX": 0.411,
+      "originY": 0.942,
+      "bodyRatio": 0.753,
+      "height": 150,
+      "small": "game/small/hero_seong_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_seong_walk": {
       "file": "game/hero_seong_walk.webp",
@@ -2338,45 +2971,55 @@
     "hero_sosurim_attack8": {
       "file": "game/hero_sosurim_attack8.webp",
       "frames": 8,
-      "frameWidth": 276,
-      "frameHeight": 263,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.989,
+      "frameWidth": 297,
+      "frameHeight": 272,
+      "originX": 0.379,
+      "originY": 0.924,
+      "bodyRatio": 0.988,
       "height": 150,
-      "small": "game/small/hero_sosurim_attack8.webp"
+      "small": "game/small/hero_sosurim_attack8.webp",
+      "model": true
     },
     "hero_sosurim_back8": {
       "file": "game/hero_sosurim_back8.webp",
       "frames": 8,
-      "frameWidth": 142,
-      "frameHeight": 194,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 1.083,
+      "frameWidth": 172,
+      "frameHeight": 275,
+      "originX": 0.52,
+      "originY": 0.943,
+      "bodyRatio": 0.977,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_sosurim_back8.webp"
+      "small": "game/small/hero_sosurim_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_sosurim_backside8": {
+      "file": "game/hero_sosurim_backside8.webp",
+      "frames": 8,
+      "frameWidth": 227,
+      "frameHeight": 270,
+      "originX": 0.496,
+      "originY": 0.949,
+      "bodyRatio": 0.996,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_sosurim_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_sosurim_death8": {
       "file": "game/hero_sosurim_death8.webp",
       "frames": 8,
-      "frameWidth": 295,
-      "frameHeight": 256,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.014,
+      "frameWidth": 209,
+      "frameHeight": 266,
+      "originX": 0.519,
+      "originY": 0.934,
+      "bodyRatio": 1.011,
       "height": 150,
-      "play": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        6,
-        7
-      ],
-      "small": "game/small/hero_sosurim_death8.webp"
+      "small": "game/small/hero_sosurim_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_sosurim_face": {
       "file": "game/hero_sosurim_face.webp"
@@ -2384,25 +3027,43 @@
     "hero_sosurim_front8": {
       "file": "game/hero_sosurim_front8.webp",
       "frames": 8,
-      "frameWidth": 162,
-      "frameHeight": 190,
-      "originX": 0.5,
-      "originY": 0.995,
-      "bodyRatio": 1.108,
+      "frameWidth": 164,
+      "frameHeight": 265,
+      "originX": 0.515,
+      "originY": 0.93,
+      "bodyRatio": 1.014,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_sosurim_front8.webp"
+      "small": "game/small/hero_sosurim_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_sosurim_frontside8": {
+      "file": "game/hero_sosurim_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 198,
+      "frameHeight": 266,
+      "originX": 0.497,
+      "originY": 0.934,
+      "bodyRatio": 1.011,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_sosurim_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_sosurim_hurt8": {
       "file": "game/hero_sosurim_hurt8.webp",
       "frames": 8,
-      "frameWidth": 226,
-      "frameHeight": 260,
-      "originX": 0.5,
-      "originY": 1,
+      "frameWidth": 205,
+      "frameHeight": 269,
+      "originX": 0.49,
+      "originY": 0.934,
       "bodyRatio": 0.999,
       "height": 150,
-      "small": "game/small/hero_sosurim_hurt8.webp"
+      "small": "game/small/hero_sosurim_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_sosurim_motion": {
       "file": "game/hero_sosurim_motion.webp",
@@ -2421,36 +3082,54 @@
     "hero_sosurim_run8": {
       "file": "game/hero_sosurim_run8.webp",
       "frames": 8,
-      "frameWidth": 220,
-      "frameHeight": 256,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.015,
+      "frameWidth": 232,
+      "frameHeight": 266,
+      "originX": 0.498,
+      "originY": 0.945,
+      "bodyRatio": 1.011,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_sosurim_run8.webp"
+      "small": "game/small/hero_sosurim_run8.webp",
+      "model": true
     },
     "hero_sosurim_sheet": {
       "file": "game/hero_sosurim_sheet.webp",
       "frames": 5,
-      "frameWidth": 200,
-      "frameHeight": 285,
-      "originX": 0.5,
-      "originY": 0.994,
-      "bodyRatio": 0.913,
+      "frameWidth": 282,
+      "frameHeight": 269,
+      "originX": 0.392,
+      "originY": 0.934,
+      "bodyRatio": 0.999,
       "height": 150,
-      "small": "game/small/hero_sosurim_sheet.webp"
+      "small": "game/small/hero_sosurim_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_sosurim_skills16": {
       "file": "game/hero_sosurim_skills16.webp",
       "frames": 16,
-      "frameWidth": 205,
-      "frameHeight": 216,
-      "originX": 0.476,
-      "originY": 1,
-      "bodyRatio": 0.974,
+      "frameWidth": 258,
+      "frameHeight": 332,
+      "originX": 0.428,
+      "originY": 0.944,
+      "bodyRatio": 0.81,
       "height": 150,
-      "small": "game/small/hero_sosurim_skills16.webp"
+      "small": "game/small/hero_sosurim_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_sosurim_stand5": {
+      "file": "game/hero_sosurim_stand5.webp",
+      "frames": 5,
+      "frameWidth": 187,
+      "frameHeight": 275,
+      "originX": 0.447,
+      "originY": 0.914,
+      "bodyRatio": 0.977,
+      "height": 150,
+      "small": "game/small/hero_sosurim_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_sosurim_walk": {
       "file": "game/hero_sosurim_walk.webp",
@@ -2476,36 +3155,55 @@
     "hero_wideok_attack8": {
       "file": "game/hero_wideok_attack8.webp",
       "frames": 8,
-      "frameWidth": 480,
-      "frameHeight": 275,
-      "originX": 0.5,
-      "originY": 0.993,
-      "bodyRatio": 0.946,
+      "frameWidth": 441,
+      "frameHeight": 282,
+      "originX": 0.366,
+      "originY": 0.927,
+      "bodyRatio": 0.953,
       "height": 150,
-      "small": "game/small/hero_wideok_attack8.webp"
+      "small": "game/small/hero_wideok_attack8.webp",
+      "model": true
     },
     "hero_wideok_back8": {
       "file": "game/hero_wideok_back8.webp",
       "frames": 8,
-      "frameWidth": 168,
-      "frameHeight": 213,
-      "originX": 0.5,
-      "originY": 0.999,
-      "bodyRatio": 0.987,
+      "frameWidth": 230,
+      "frameHeight": 272,
+      "originX": 0.459,
+      "originY": 0.946,
+      "bodyRatio": 0.988,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_wideok_back8.webp"
+      "small": "game/small/hero_wideok_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_wideok_backside8": {
+      "file": "game/hero_wideok_backside8.webp",
+      "frames": 8,
+      "frameWidth": 380,
+      "frameHeight": 265,
+      "originX": 0.422,
+      "originY": 0.956,
+      "bodyRatio": 1.014,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_wideok_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_wideok_death8": {
       "file": "game/hero_wideok_death8.webp",
       "frames": 8,
-      "frameWidth": 153,
-      "frameHeight": 261,
-      "originX": 0.5,
-      "originY": 0.994,
-      "bodyRatio": 0.995,
+      "frameWidth": 204,
+      "frameHeight": 315,
+      "originX": 0.547,
+      "originY": 0.915,
+      "bodyRatio": 0.853,
       "height": 150,
-      "small": "game/small/hero_wideok_death8.webp"
+      "small": "game/small/hero_wideok_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_wideok_face": {
       "file": "game/hero_wideok_face.webp"
@@ -2513,25 +3211,43 @@
     "hero_wideok_front8": {
       "file": "game/hero_wideok_front8.webp",
       "frames": 8,
-      "frameWidth": 178,
-      "frameHeight": 198,
-      "originX": 0.5,
-      "originY": 0.992,
-      "bodyRatio": 1.062,
+      "frameWidth": 160,
+      "frameHeight": 263,
+      "originX": 0.597,
+      "originY": 0.925,
+      "bodyRatio": 1.022,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_wideok_front8.webp"
+      "small": "game/small/hero_wideok_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_wideok_frontside8": {
+      "file": "game/hero_wideok_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 237,
+      "frameHeight": 263,
+      "originX": 0.597,
+      "originY": 0.933,
+      "bodyRatio": 1.022,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_wideok_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_wideok_hurt8": {
       "file": "game/hero_wideok_hurt8.webp",
       "frames": 8,
-      "frameWidth": 177,
-      "frameHeight": 279,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 0.933,
+      "frameWidth": 197,
+      "frameHeight": 311,
+      "originX": 0.581,
+      "originY": 0.927,
+      "bodyRatio": 0.864,
       "height": 150,
-      "small": "game/small/hero_wideok_hurt8.webp"
+      "small": "game/small/hero_wideok_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_wideok_motion": {
       "file": "game/hero_wideok_motion.webp",
@@ -2550,36 +3266,54 @@
     "hero_wideok_run8": {
       "file": "game/hero_wideok_run8.webp",
       "frames": 8,
-      "frameWidth": 326,
-      "frameHeight": 280,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 0.93,
+      "frameWidth": 342,
+      "frameHeight": 261,
+      "originX": 0.484,
+      "originY": 0.948,
+      "bodyRatio": 1.03,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_wideok_run8.webp"
+      "small": "game/small/hero_wideok_run8.webp",
+      "model": true
     },
     "hero_wideok_sheet": {
       "file": "game/hero_wideok_sheet.webp",
       "frames": 5,
-      "frameWidth": 308,
-      "frameHeight": 302,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 0.861,
+      "frameWidth": 416,
+      "frameHeight": 291,
+      "originX": 0.379,
+      "originY": 0.908,
+      "bodyRatio": 0.924,
       "height": 150,
-      "small": "game/small/hero_wideok_sheet.webp"
+      "small": "game/small/hero_wideok_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_wideok_skills16": {
       "file": "game/hero_wideok_skills16.webp",
       "frames": 16,
-      "frameWidth": 319,
-      "frameHeight": 261,
-      "originX": 0.298,
-      "originY": 1,
-      "bodyRatio": 0.805,
+      "frameWidth": 455,
+      "frameHeight": 403,
+      "originX": 0.37,
+      "originY": 0.936,
+      "bodyRatio": 0.667,
       "height": 150,
-      "small": "game/small/hero_wideok_skills16.webp"
+      "small": "game/small/hero_wideok_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_wideok_stand5": {
+      "file": "game/hero_wideok_stand5.webp",
+      "frames": 5,
+      "frameWidth": 203,
+      "frameHeight": 314,
+      "originX": 0.505,
+      "originY": 0.934,
+      "bodyRatio": 0.856,
+      "height": 150,
+      "small": "game/small/hero_wideok_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_wideok_walk": {
       "file": "game/hero_wideok_walk.webp",
@@ -2594,36 +3328,55 @@
     "hero_yeongaesomun_attack8": {
       "file": "game/hero_yeongaesomun_attack8.webp",
       "frames": 8,
-      "frameWidth": 392,
-      "frameHeight": 263,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.99,
+      "frameWidth": 306,
+      "frameHeight": 393,
+      "originX": 0.355,
+      "originY": 0.909,
+      "bodyRatio": 0.684,
       "height": 150,
-      "small": "game/small/hero_yeongaesomun_attack8.webp"
+      "small": "game/small/hero_yeongaesomun_attack8.webp",
+      "model": true
     },
     "hero_yeongaesomun_back8": {
       "file": "game/hero_yeongaesomun_back8.webp",
       "frames": 8,
-      "frameWidth": 153,
-      "frameHeight": 193,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 1.089,
+      "frameWidth": 186,
+      "frameHeight": 277,
+      "originX": 0.395,
+      "originY": 0.936,
+      "bodyRatio": 0.97,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_yeongaesomun_back8.webp"
+      "small": "game/small/hero_yeongaesomun_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_yeongaesomun_backside8": {
+      "file": "game/hero_yeongaesomun_backside8.webp",
+      "frames": 8,
+      "frameWidth": 223,
+      "frameHeight": 291,
+      "originX": 0.5,
+      "originY": 0.881,
+      "bodyRatio": 0.924,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_yeongaesomun_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongaesomun_death8": {
       "file": "game/hero_yeongaesomun_death8.webp",
       "frames": 8,
-      "frameWidth": 132,
-      "frameHeight": 242,
-      "originX": 0.5,
-      "originY": 0.997,
-      "bodyRatio": 1.074,
+      "frameWidth": 198,
+      "frameHeight": 286,
+      "originX": 0.518,
+      "originY": 0.879,
+      "bodyRatio": 0.94,
       "height": 150,
-      "small": "game/small/hero_yeongaesomun_death8.webp"
+      "small": "game/small/hero_yeongaesomun_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongaesomun_face": {
       "file": "game/hero_yeongaesomun_face.webp"
@@ -2631,25 +3384,43 @@
     "hero_yeongaesomun_front8": {
       "file": "game/hero_yeongaesomun_front8.webp",
       "frames": 8,
-      "frameWidth": 138,
-      "frameHeight": 190,
-      "originX": 0.5,
-      "originY": 0.989,
-      "bodyRatio": 1.108,
+      "frameWidth": 199,
+      "frameHeight": 262,
+      "originX": 0.661,
+      "originY": 0.929,
+      "bodyRatio": 1.026,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_yeongaesomun_front8.webp"
+      "small": "game/small/hero_yeongaesomun_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_yeongaesomun_frontside8": {
+      "file": "game/hero_yeongaesomun_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 218,
+      "frameHeight": 264,
+      "originX": 0.553,
+      "originY": 0.933,
+      "bodyRatio": 1.018,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_yeongaesomun_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongaesomun_hurt8": {
       "file": "game/hero_yeongaesomun_hurt8.webp",
       "frames": 8,
-      "frameWidth": 237,
-      "frameHeight": 268,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.97,
+      "frameWidth": 169,
+      "frameHeight": 288,
+      "originX": 0.494,
+      "originY": 0.88,
+      "bodyRatio": 0.933,
       "height": 150,
-      "small": "game/small/hero_yeongaesomun_hurt8.webp"
+      "small": "game/small/hero_yeongaesomun_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongaesomun_motion": {
       "file": "game/hero_yeongaesomun_motion.webp",
@@ -2668,36 +3439,54 @@
     "hero_yeongaesomun_run8": {
       "file": "game/hero_yeongaesomun_run8.webp",
       "frames": 8,
-      "frameWidth": 346,
-      "frameHeight": 283,
+      "frameWidth": 227,
+      "frameHeight": 278,
       "originX": 0.5,
-      "originY": 0.979,
-      "bodyRatio": 0.919,
+      "originY": 0.901,
+      "bodyRatio": 0.967,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_yeongaesomun_run8.webp"
+      "small": "game/small/hero_yeongaesomun_run8.webp",
+      "model": true
     },
     "hero_yeongaesomun_sheet": {
       "file": "game/hero_yeongaesomun_sheet.webp",
       "frames": 5,
-      "frameWidth": 193,
-      "frameHeight": 261,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.997,
+      "frameWidth": 293,
+      "frameHeight": 288,
+      "originX": 0.363,
+      "originY": 0.88,
+      "bodyRatio": 0.933,
       "height": 150,
-      "small": "game/small/hero_yeongaesomun_sheet.webp"
+      "small": "game/small/hero_yeongaesomun_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongaesomun_skills16": {
       "file": "game/hero_yeongaesomun_skills16.webp",
       "frames": 16,
-      "frameWidth": 244,
-      "frameHeight": 212,
-      "originX": 0.373,
-      "originY": 1,
-      "bodyRatio": 0.991,
+      "frameWidth": 332,
+      "frameHeight": 295,
+      "originX": 0.438,
+      "originY": 0.883,
+      "bodyRatio": 0.911,
       "height": 150,
-      "small": "game/small/hero_yeongaesomun_skills16.webp"
+      "small": "game/small/hero_yeongaesomun_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_yeongaesomun_stand5": {
+      "file": "game/hero_yeongaesomun_stand5.webp",
+      "frames": 5,
+      "frameWidth": 225,
+      "frameHeight": 289,
+      "originX": 0.456,
+      "originY": 0.88,
+      "bodyRatio": 0.93,
+      "height": 150,
+      "small": "game/small/hero_yeongaesomun_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongaesomun_walk": {
       "file": "game/hero_yeongaesomun_walk.webp",
@@ -2712,36 +3501,55 @@
     "hero_yeongyang_attack8": {
       "file": "game/hero_yeongyang_attack8.webp",
       "frames": 8,
-      "frameWidth": 275,
-      "frameHeight": 277,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 0.938,
+      "frameWidth": 323,
+      "frameHeight": 344,
+      "originX": 0.531,
+      "originY": 0.957,
+      "bodyRatio": 0.781,
       "height": 150,
-      "small": "game/small/hero_yeongyang_attack8.webp"
+      "small": "game/small/hero_yeongyang_attack8.webp",
+      "model": true
     },
     "hero_yeongyang_back8": {
       "file": "game/hero_yeongyang_back8.webp",
       "frames": 8,
-      "frameWidth": 192,
-      "frameHeight": 204,
-      "originX": 0.5,
-      "originY": 0.992,
-      "bodyRatio": 1.032,
+      "frameWidth": 204,
+      "frameHeight": 278,
+      "originX": 0.581,
+      "originY": 0.933,
+      "bodyRatio": 0.967,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_yeongyang_back8.webp"
+      "small": "game/small/hero_yeongyang_back8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_yeongyang_backside8": {
+      "file": "game/hero_yeongyang_backside8.webp",
+      "frames": 8,
+      "frameWidth": 296,
+      "frameHeight": 273,
+      "originX": 0.573,
+      "originY": 0.939,
+      "bodyRatio": 0.985,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_yeongyang_backside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongyang_death8": {
       "file": "game/hero_yeongyang_death8.webp",
       "frames": 8,
-      "frameWidth": 310,
-      "frameHeight": 242,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1.073,
+      "frameWidth": 242,
+      "frameHeight": 267,
+      "originX": 0.461,
+      "originY": 0.926,
+      "bodyRatio": 1.007,
       "height": 150,
-      "small": "game/small/hero_yeongyang_death8.webp"
+      "small": "game/small/hero_yeongyang_death8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongyang_face": {
       "file": "game/hero_yeongyang_face.webp"
@@ -2749,25 +3557,43 @@
     "hero_yeongyang_front8": {
       "file": "game/hero_yeongyang_front8.webp",
       "frames": 8,
-      "frameWidth": 372,
-      "frameHeight": 198,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 1.062,
+      "frameWidth": 207,
+      "frameHeight": 270,
+      "originX": 0.519,
+      "originY": 0.92,
+      "bodyRatio": 0.996,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_yeongyang_front8.webp"
+      "small": "game/small/hero_yeongyang_front8.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_yeongyang_frontside8": {
+      "file": "game/hero_yeongyang_frontside8.webp",
+      "frames": 8,
+      "frameWidth": 278,
+      "frameHeight": 271,
+      "originX": 0.552,
+      "originY": 0.92,
+      "bodyRatio": 0.992,
+      "height": 150,
+      "run": true,
+      "small": "game/small/hero_yeongyang_frontside8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongyang_hurt8": {
       "file": "game/hero_yeongyang_hurt8.webp",
       "frames": 8,
-      "frameWidth": 272,
-      "frameHeight": 260,
-      "originX": 0.5,
-      "originY": 1,
-      "bodyRatio": 1,
+      "frameWidth": 237,
+      "frameHeight": 268,
+      "originX": 0.483,
+      "originY": 0.934,
+      "bodyRatio": 1.003,
       "height": 150,
-      "small": "game/small/hero_yeongyang_hurt8.webp"
+      "small": "game/small/hero_yeongyang_hurt8.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongyang_motion": {
       "file": "game/hero_yeongyang_motion.webp",
@@ -2786,36 +3612,54 @@
     "hero_yeongyang_run8": {
       "file": "game/hero_yeongyang_run8.webp",
       "frames": 8,
-      "frameWidth": 265,
-      "frameHeight": 277,
-      "originX": 0.5,
-      "originY": 0.998,
-      "bodyRatio": 0.939,
+      "frameWidth": 305,
+      "frameHeight": 270,
+      "originX": 0.575,
+      "originY": 0.931,
+      "bodyRatio": 0.996,
       "height": 150,
       "run": true,
-      "small": "game/small/hero_yeongyang_run8.webp"
+      "small": "game/small/hero_yeongyang_run8.webp",
+      "model": true
     },
     "hero_yeongyang_sheet": {
       "file": "game/hero_yeongyang_sheet.webp",
       "frames": 5,
-      "frameWidth": 234,
-      "frameHeight": 285,
-      "originX": 0.5,
-      "originY": 0.979,
-      "bodyRatio": 0.913,
+      "frameWidth": 296,
+      "frameHeight": 264,
+      "originX": 0.542,
+      "originY": 0.948,
+      "bodyRatio": 1.018,
       "height": 150,
-      "small": "game/small/hero_yeongyang_sheet.webp"
+      "small": "game/small/hero_yeongyang_sheet.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongyang_skills16": {
       "file": "game/hero_yeongyang_skills16.webp",
       "frames": 16,
-      "frameWidth": 305,
-      "frameHeight": 282,
-      "originX": 0.412,
-      "originY": 1,
-      "bodyRatio": 0.744,
+      "frameWidth": 337,
+      "frameHeight": 344,
+      "originX": 0.533,
+      "originY": 0.946,
+      "bodyRatio": 0.781,
       "height": 150,
-      "small": "game/small/hero_yeongyang_skills16.webp"
+      "small": "game/small/hero_yeongyang_skills16.webp",
+      "model": true,
+      "share": 0.47
+    },
+    "hero_yeongyang_stand5": {
+      "file": "game/hero_yeongyang_stand5.webp",
+      "frames": 5,
+      "frameWidth": 212,
+      "frameHeight": 271,
+      "originX": 0.512,
+      "originY": 0.927,
+      "bodyRatio": 0.992,
+      "height": 150,
+      "small": "game/small/hero_yeongyang_stand5.webp",
+      "model": true,
+      "share": 0.47
     },
     "hero_yeongyang_walk": {
       "file": "game/hero_yeongyang_walk.webp",
@@ -3035,7 +3879,8 @@
       "originX": 0.498,
       "originY": 0.717,
       "ground": 0.717,
-      "height": 241
+      "height": 241,
+      "small": "game/small/log.webp"
     },
     "minion_melee": {
       "file": "game/minion_melee.webp",
@@ -3233,93 +4078,108 @@
       "file": "game/mountain.webp",
       "originX": 0.5,
       "originY": 0.96,
-      "height": 430
+      "height": 430,
+      "small": "game/small/mountain.webp"
     },
     "obj_board": {
       "file": "game/obj_board.webp",
       "originX": 0.5,
       "originY": 0.86,
-      "height": 190
+      "height": 190,
+      "small": "game/small/obj_board.webp"
     },
     "obj_flag": {
       "file": "game/obj_flag.webp",
       "originX": 0.27,
       "originY": 0.88,
-      "height": 250
+      "height": 250,
+      "small": "game/small/obj_flag.webp"
     },
     "obj_outpost": {
       "file": "game/obj_outpost.webp",
       "originX": 0.5,
       "originY": 0.75,
-      "height": 225
+      "height": 225,
+      "small": "game/small/obj_outpost.webp"
     },
     "obj_shield": {
       "file": "game/obj_shield.webp",
       "originX": 0.5,
       "originY": 0.9,
-      "height": 118
+      "height": 118,
+      "small": "game/small/obj_shield.webp"
     },
     "obj_stele": {
       "file": "game/obj_stele.webp",
       "originX": 0.5,
       "originY": 0.79,
-      "height": 205
+      "height": 205,
+      "small": "game/small/obj_stele.webp"
     },
     "obj_wall": {
       "file": "game/obj_wall.webp",
       "originX": 0.5,
       "originY": 0.8,
-      "height": 72
+      "height": 72,
+      "small": "game/small/obj_wall.webp"
     },
     "prop_1": {
       "file": "game/prop_1.webp",
       "originX": 0.5,
       "originY": 0.96,
-      "height": 210
+      "height": 210,
+      "small": "game/small/prop_1.webp"
     },
     "prop_2": {
       "file": "game/prop_2.webp",
       "originX": 0.5,
       "originY": 0.96,
-      "height": 200
+      "height": 200,
+      "small": "game/small/prop_2.webp"
     },
     "prop_3": {
       "file": "game/prop_3.webp",
       "originX": 0.5,
       "originY": 0.96,
-      "height": 210
+      "height": 210,
+      "small": "game/small/prop_3.webp"
     },
     "prop_4": {
       "file": "game/prop_4.webp",
       "originX": 0.5,
       "originY": 0.96,
-      "height": 200
+      "height": 200,
+      "small": "game/small/prop_4.webp"
     },
     "prop_5": {
       "file": "game/prop_5.webp",
       "originX": 0.5,
       "originY": 0.96,
-      "height": 110
+      "height": 110,
+      "small": "game/small/prop_5.webp"
     },
     "prop_6": {
       "file": "game/prop_6.webp",
       "originX": 0.5,
       "originY": 0.96,
-      "height": 90
+      "height": 90,
+      "small": "game/small/prop_6.webp"
     },
     "ravine": {
       "file": "game/ravine.webp",
       "originX": 0.484,
       "originY": 0.597,
       "ground": 0.597,
-      "height": 322
+      "height": 322,
+      "small": "game/small/ravine.webp"
     },
     "reeds": {
       "file": "game/reeds.webp",
       "originX": 0.505,
       "originY": 0.653,
       "ground": 0.632,
-      "height": 313
+      "height": 313,
+      "small": "game/small/reeds.webp"
     },
     "stream_bank": {
       "file": "game/stream_bank.webp"
@@ -3342,14 +4202,16 @@
       "originX": 0.5,
       "originY": 0.62,
       "ground": 0.62,
-      "height": 235
+      "height": 235,
+      "small": "game/small/struct_baekje_tower.webp"
     },
     "struct_baekje_tower_ruin": {
       "file": "game/struct_baekje_tower_ruin.webp",
       "originX": 0.5,
       "originY": 0.605,
       "ground": 0.605,
-      "height": 228
+      "height": 228,
+      "small": "game/small/struct_baekje_tower_ruin.webp"
     },
     "struct_blue_base": {
       "file": "game/struct_blue_base.webp",
@@ -3367,7 +4229,8 @@
       "file": "game/struct_blue_gate.webp",
       "originX": 0.5,
       "originY": 0.682,
-      "height": 293
+      "height": 293,
+      "small": "game/small/struct_blue_gate.webp"
     },
     "struct_blue_gate_ruin": {
       "file": "game/struct_blue_gate_ruin.webp",
@@ -3380,19 +4243,22 @@
       "originX": 0.499,
       "originY": 0.694,
       "ground": 0.694,
-      "height": 364
+      "height": 364,
+      "small": "game/small/struct_blue_palace.webp"
     },
     "struct_blue_tower": {
       "file": "game/struct_blue_tower.webp",
       "originX": 0.5,
       "originY": 0.75,
-      "height": 270
+      "height": 270,
+      "small": "game/small/struct_blue_tower.webp"
     },
     "struct_blue_tower_ruin": {
       "file": "game/struct_blue_tower_ruin.webp",
       "originX": 0.5,
       "originY": 0.75,
-      "height": 270
+      "height": 270,
+      "small": "game/small/struct_blue_tower_ruin.webp"
     },
     "struct_goguryeo_base": {
       "file": "game/struct_goguryeo_base.webp",
@@ -3405,13 +4271,15 @@
       "file": "game/struct_goguryeo_tower.webp",
       "originX": 0.5,
       "originY": 0.75,
-      "height": 270
+      "height": 270,
+      "small": "game/small/struct_goguryeo_tower.webp"
     },
     "struct_goguryeo_tower_ruin": {
       "file": "game/struct_goguryeo_tower_ruin.webp",
       "originX": 0.5,
       "originY": 0.75,
-      "height": 270
+      "height": 270,
+      "small": "game/small/struct_goguryeo_tower_ruin.webp"
     },
     "struct_red_base": {
       "file": "game/struct_red_base.webp",
@@ -3429,7 +4297,8 @@
       "file": "game/struct_red_gate.webp",
       "originX": 0.501,
       "originY": 0.684,
-      "height": 306
+      "height": 306,
+      "small": "game/small/struct_red_gate.webp"
     },
     "struct_red_gate_ruin": {
       "file": "game/struct_red_gate_ruin.webp",
@@ -3442,19 +4311,22 @@
       "originX": 0.506,
       "originY": 0.723,
       "ground": 0.723,
-      "height": 354
+      "height": 354,
+      "small": "game/small/struct_red_palace.webp"
     },
     "struct_red_tower": {
       "file": "game/struct_red_tower.webp",
       "originX": 0.5,
       "originY": 0.7,
-      "height": 270
+      "height": 270,
+      "small": "game/small/struct_red_tower.webp"
     },
     "struct_red_tower_ruin": {
       "file": "game/struct_red_tower_ruin.webp",
       "originX": 0.5,
       "originY": 0.7,
-      "height": 270
+      "height": 270,
+      "small": "game/small/struct_red_tower_ruin.webp"
     },
     "struct_silla_base": {
       "file": "game/struct_silla_base.webp",
@@ -3474,13 +4346,15 @@
       "file": "game/struct_silla_tower.webp",
       "originX": 0.5,
       "originY": 0.7,
-      "height": 270
+      "height": 270,
+      "small": "game/small/struct_silla_tower.webp"
     },
     "struct_silla_tower_ruin": {
       "file": "game/struct_silla_tower_ruin.webp",
       "originX": 0.5,
       "originY": 0.7,
-      "height": 270
+      "height": 270,
+      "small": "game/small/struct_silla_tower_ruin.webp"
     },
     "summon_hwarang_attack8": {
       "file": "game/summon_hwarang_attack8.webp",
@@ -3586,125 +4460,144 @@
       "originX": 0.408,
       "originY": 0.827,
       "ground": 0.744,
-      "height": 290
+      "height": 290,
+      "small": "game/small/tree_birch.webp"
     },
     "tree_chestnut": {
       "file": "game/tree_chestnut.webp",
       "originX": 0.494,
       "originY": 0.838,
       "ground": 0.749,
-      "height": 259
+      "height": 259,
+      "small": "game/small/tree_chestnut.webp"
     },
     "tree_dead": {
       "file": "game/tree_dead.webp",
       "originX": 0.5,
       "originY": 0.762,
       "ground": 0.687,
-      "height": 253
+      "height": 253,
+      "small": "game/small/tree_dead.webp"
     },
     "tree_ginkgo": {
       "file": "game/tree_ginkgo.webp",
       "originX": 0.502,
       "originY": 0.796,
       "ground": 0.717,
-      "height": 268
+      "height": 268,
+      "small": "game/small/tree_ginkgo.webp"
     },
     "tree_maple": {
       "file": "game/tree_maple.webp",
       "originX": 0.45,
       "originY": 0.788,
       "ground": 0.719,
-      "height": 253
+      "height": 253,
+      "small": "game/small/tree_maple.webp"
     },
     "tree_oak": {
       "file": "game/tree_oak.webp",
       "originX": 0.497,
       "originY": 0.778,
       "ground": 0.702,
-      "height": 287
+      "height": 287,
+      "small": "game/small/tree_oak.webp"
     },
     "tree_persimmon": {
       "file": "game/tree_persimmon.webp",
       "originX": 0.472,
       "originY": 0.802,
       "ground": 0.736,
-      "height": 252
+      "height": 252,
+      "small": "game/small/tree_persimmon.webp"
     },
     "tree_pine": {
       "file": "game/tree_pine.webp",
       "originX": 0.416,
       "originY": 0.851,
       "ground": 0.753,
-      "height": 302
+      "height": 302,
+      "small": "game/small/tree_pine.webp"
     },
     "wall_blue_diagonal": {
       "file": "game/wall_blue_diagonal.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 130
+      "height": 130,
+      "small": "game/small/wall_blue_diagonal.webp"
     },
     "wall_blue_front": {
       "file": "game/wall_blue_front.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 130
+      "height": 130,
+      "small": "game/small/wall_blue_front.webp"
     },
     "wall_blue_side": {
       "file": "game/wall_blue_side.webp",
       "originX": 0.5,
       "originY": 1,
       "height": 454,
-      "ground": 0.815
+      "ground": 0.815,
+      "small": "game/small/wall_blue_side.webp"
     },
     "wall_red_diagonal": {
       "file": "game/wall_red_diagonal.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 130
+      "height": 130,
+      "small": "game/small/wall_red_diagonal.webp"
     },
     "wall_red_front": {
       "file": "game/wall_red_front.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 130
+      "height": 130,
+      "small": "game/small/wall_red_front.webp"
     },
     "wall_red_side": {
       "file": "game/wall_red_side.webp",
       "originX": 0.5,
       "originY": 1,
       "height": 454,
-      "ground": 0.815
+      "ground": 0.815,
+      "small": "game/small/wall_red_side.webp"
     },
     "wallskin_blue_face": {
       "file": "game/wallskin_blue_face.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 84
+      "height": 84,
+      "small": "game/small/wallskin_blue_face.webp"
     },
     "wallskin_blue_top": {
       "file": "game/wallskin_blue_top.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 68
+      "height": 68,
+      "small": "game/small/wallskin_blue_top.webp"
     },
     "wallskin_red_face": {
       "file": "game/wallskin_red_face.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 84
+      "height": 84,
+      "small": "game/small/wallskin_red_face.webp"
     },
     "wallskin_red_top": {
       "file": "game/wallskin_red_top.webp",
       "originX": 0.5,
       "originY": 1,
-      "height": 68
+      "height": 68,
+      "small": "game/small/wallskin_red_top.webp"
     },
     "waterfall": {
       "file": "game/waterfall.webp",
       "originX": 0.5,
       "originY": 0.63,
       "ground": 0.63,
-      "height": 373
+      "height": 373,
+      "small": "game/small/waterfall.webp"
     }
   }
 }
