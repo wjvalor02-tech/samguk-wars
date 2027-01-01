@@ -764,6 +764,10 @@
       "file": "game/ground_road.webp",
       "small": "game/small/ground_road.webp"
     },
+    "ground_snow": {
+      "file": "game/ground_snow.webp",
+      "small": "game/small/ground_snow.webp"
+    },
     "ground_yard": {
       "file": "game/ground_yard.webp",
       "small": "game/small/ground_yard.webp"
@@ -4727,6 +4731,129 @@
       "ground": 0.63,
       "height": 373,
       "small": "game/small/waterfall.webp"
+    },
+    "winter_bamboo": {
+      "file": "game/winter_bamboo.webp",
+      "originX": 0.496,
+      "originY": 0.65,
+      "ground": 0.629,
+      "height": 280,
+      "small": "game/small/winter_bamboo.webp"
+    },
+    "winter_boulders": {
+      "file": "game/winter_boulders.webp",
+      "originX": 0.498,
+      "originY": 0.777,
+      "ground": 0.749,
+      "height": 163,
+      "small": "game/small/winter_boulders.webp"
+    },
+    "winter_bush": {
+      "file": "game/winter_bush.webp",
+      "originX": 0.498,
+      "originY": 0.818,
+      "ground": 0.733,
+      "height": 141,
+      "small": "game/small/winter_bush.webp"
+    },
+    "winter_cave": {
+      "file": "game/winter_cave.webp",
+      "originX": 0.5,
+      "originY": 0.739,
+      "ground": 0.739,
+      "height": 314
+    },
+    "winter_crag": {
+      "file": "game/winter_crag.webp",
+      "originX": 0.507,
+      "originY": 0.827,
+      "ground": 0.827,
+      "height": 402
+    },
+    "winter_log": {
+      "file": "game/winter_log.webp",
+      "originX": 0.498,
+      "originY": 0.722,
+      "ground": 0.722,
+      "height": 241,
+      "small": "game/small/winter_log.webp"
+    },
+    "winter_ravine": {
+      "file": "game/winter_ravine.webp",
+      "originX": 0.483,
+      "originY": 0.601,
+      "ground": 0.601,
+      "height": 322
+    },
+    "winter_reeds": {
+      "file": "game/winter_reeds.webp",
+      "originX": 0.505,
+      "originY": 0.658,
+      "ground": 0.637,
+      "height": 311
+    },
+    "winter_tree_birch": {
+      "file": "game/winter_tree_birch.webp",
+      "originX": 0.405,
+      "originY": 0.833,
+      "ground": 0.749,
+      "height": 289,
+      "small": "game/small/winter_tree_birch.webp"
+    },
+    "winter_tree_chestnut": {
+      "file": "game/winter_tree_chestnut.webp",
+      "originX": 0.499,
+      "originY": 0.843,
+      "ground": 0.753,
+      "height": 256,
+      "small": "game/small/winter_tree_chestnut.webp"
+    },
+    "winter_tree_dead": {
+      "file": "game/winter_tree_dead.webp",
+      "originX": 0.499,
+      "originY": 0.767,
+      "ground": 0.691,
+      "height": 251,
+      "small": "game/small/winter_tree_dead.webp"
+    },
+    "winter_tree_maple": {
+      "file": "game/winter_tree_maple.webp",
+      "originX": 0.447,
+      "originY": 0.795,
+      "ground": 0.725,
+      "height": 250,
+      "small": "game/small/winter_tree_maple.webp"
+    },
+    "winter_tree_oak": {
+      "file": "game/winter_tree_oak.webp",
+      "originX": 0.491,
+      "originY": 0.781,
+      "ground": 0.704,
+      "height": 285,
+      "small": "game/small/winter_tree_oak.webp"
+    },
+    "winter_tree_persimmon": {
+      "file": "game/winter_tree_persimmon.webp",
+      "originX": 0.45,
+      "originY": 0.806,
+      "ground": 0.74,
+      "height": 250,
+      "small": "game/small/winter_tree_persimmon.webp"
+    },
+    "winter_tree_pine": {
+      "file": "game/winter_tree_pine.webp",
+      "originX": 0.416,
+      "originY": 0.856,
+      "ground": 0.758,
+      "height": 301,
+      "small": "game/small/winter_tree_pine.webp"
+    },
+    "winter_waterfall": {
+      "file": "game/winter_waterfall.webp",
+      "originX": 0.501,
+      "originY": 0.635,
+      "ground": 0.635,
+      "height": 372
     }
   }
 }
