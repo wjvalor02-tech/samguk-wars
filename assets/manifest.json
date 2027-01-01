@@ -54,6 +54,9 @@
     "card_gwansan": {
       "file": "game/card_gwansan.webp"
     },
+    "card_hangang": {
+      "file": "game/card_hangang.webp"
+    },
     "card_pyongyang": {
       "file": "game/card_pyongyang.webp"
     },
@@ -4352,6 +4355,20 @@
     },
     "struct_goguryeo_base": {
       "file": "game/struct_goguryeo_base.webp",
+      "originX": 0.5,
+      "originY": 0.58,
+      "ground": 0.58,
+      "height": 380
+    },
+    "struct_goguryeo_base_fallen_baekje": {
+      "file": "game/struct_goguryeo_base_fallen_baekje.webp",
+      "originX": 0.5,
+      "originY": 0.58,
+      "ground": 0.58,
+      "height": 380
+    },
+    "struct_goguryeo_base_fallen_silla": {
+      "file": "game/struct_goguryeo_base_fallen_silla.webp",
       "originX": 0.5,
       "originY": 0.58,
       "ground": 0.58,
