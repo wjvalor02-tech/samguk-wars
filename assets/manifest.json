@@ -4258,6 +4258,54 @@
       "height": 90,
       "small": "game/small/prop_6.webp"
     },
+    "range_crags": {
+      "file": "game/range_crags.webp",
+      "originX": 0.5,
+      "originY": 0.83,
+      "ground": 0.83,
+      "height": 371,
+      "small": "game/small/range_crags.webp"
+    },
+    "range_foot": {
+      "file": "game/range_foot.webp",
+      "originX": 0.5,
+      "originY": 0.75,
+      "ground": 0.75,
+      "height": 94,
+      "small": "game/small/range_foot.webp"
+    },
+    "range_hill": {
+      "file": "game/range_hill.webp",
+      "originX": 0.5,
+      "originY": 0.8,
+      "ground": 0.8,
+      "height": 227,
+      "small": "game/small/range_hill.webp"
+    },
+    "range_peak": {
+      "file": "game/range_peak.webp",
+      "originX": 0.5,
+      "originY": 0.84,
+      "ground": 0.84,
+      "height": 419,
+      "small": "game/small/range_peak.webp"
+    },
+    "range_ridge": {
+      "file": "game/range_ridge.webp",
+      "originX": 0.5,
+      "originY": 0.8200000000000001,
+      "ground": 0.8200000000000001,
+      "height": 328,
+      "small": "game/small/range_ridge.webp"
+    },
+    "range_wood": {
+      "file": "game/range_wood.webp",
+      "originX": 0.5,
+      "originY": 0.8200000000000001,
+      "ground": 0.8200000000000001,
+      "height": 317,
+      "small": "game/small/range_wood.webp"
+    },
     "ravine": {
       "file": "game/ravine.webp",
       "originX": 0.484,
